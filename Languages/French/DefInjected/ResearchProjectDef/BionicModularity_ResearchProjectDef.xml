@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_AnomalyModules.description>Recherchez et produisez des implants spéciaux et des modules bioniques qui utilisent des phénomènes et des matériaux anormaux tels que la bioferrite.</BM_AnomalyModules.description>
+  <BM_AnomalyModules.generalRules.rulesStrings.0>subject-&gt;implantation anormale</BM_AnomalyModules.generalRules.rulesStrings.0>
+  <BM_AnomalyModules.generalRules.rulesStrings.1>subject-&gt;implants anormaux</BM_AnomalyModules.generalRules.rulesStrings.1>
+  <BM_AnomalyModules.generalRules.rulesStrings.10>subject_gerund-&gt;assemblage d'implants anormaux</BM_AnomalyModules.generalRules.rulesStrings.10>
+  <BM_AnomalyModules.generalRules.rulesStrings.11>subject_gerund-&gt;implantation de matériaux anormaux</BM_AnomalyModules.generalRules.rulesStrings.11>
+  <BM_AnomalyModules.generalRules.rulesStrings.12>subject_gerund-&gt;assemblage d'implants anormaux</BM_AnomalyModules.generalRules.rulesStrings.12>
+  <BM_AnomalyModules.generalRules.rulesStrings.13>subject_gerund-&gt;fabrication d’implants en bioferrite</BM_AnomalyModules.generalRules.rulesStrings.13>
+  <BM_AnomalyModules.generalRules.rulesStrings.14>subject_gerund-&gt;fabrication d’implants anormaux</BM_AnomalyModules.generalRules.rulesStrings.14>
+  <BM_AnomalyModules.generalRules.rulesStrings.15>subject_gerund-&gt;fabrication d’implants en bioferrite</BM_AnomalyModules.generalRules.rulesStrings.15>
+  <BM_AnomalyModules.generalRules.rulesStrings.2>subject-&gt;prothèses bioniques anormales</BM_AnomalyModules.generalRules.rulesStrings.2>
+  <BM_AnomalyModules.generalRules.rulesStrings.3>subject-&gt;usinage anormal</BM_AnomalyModules.generalRules.rulesStrings.3>
+  <BM_AnomalyModules.generalRules.rulesStrings.4>subject-&gt;implants en bioferrite</BM_AnomalyModules.generalRules.rulesStrings.4>
+  <BM_AnomalyModules.generalRules.rulesStrings.5>subject-&gt;implantation de bioferrite</BM_AnomalyModules.generalRules.rulesStrings.5>
+  <BM_AnomalyModules.generalRules.rulesStrings.6>subject_story-&gt;a testé divers matériaux et substances anormaux sur des volontaires comme sur des sujets non consentants</BM_AnomalyModules.generalRules.rulesStrings.6>
+  <BM_AnomalyModules.generalRules.rulesStrings.7>subject_story-&gt;a découvert diverses propriétés de la bioferrite et les a exploitées pour fabriquer des implants</BM_AnomalyModules.generalRules.rulesStrings.7>
+  <BM_AnomalyModules.generalRules.rulesStrings.8>subject_story-&gt;a utilisé un matériau anormal afin de produire des implants défiant la physique</BM_AnomalyModules.generalRules.rulesStrings.8>
+  <BM_AnomalyModules.generalRules.rulesStrings.9>subject_gerund-&gt;assemblage d'implants en bioferrite</BM_AnomalyModules.generalRules.rulesStrings.9>
+  <BM_AnomalyModules.label>Modules bioniques anormaux</BM_AnomalyModules.label>
+  <BM_ChemicalModules.description>Fabriquez des modules et des implants bioniques capables de synthétiser, de stocker et de lancer divers produits chimiques.</BM_ChemicalModules.description>
+  <BM_ChemicalModules.generalRules.rulesStrings.0>subject-&gt;chimie compacte</BM_ChemicalModules.generalRules.rulesStrings.0>
+  <BM_ChemicalModules.generalRules.rulesStrings.1>subject-&gt;modules de synthèse chimique</BM_ChemicalModules.generalRules.rulesStrings.1>
+  <BM_ChemicalModules.generalRules.rulesStrings.10>bm_chemical_devices-&gt;émetteur</BM_ChemicalModules.generalRules.rulesStrings.10>
+  <BM_ChemicalModules.generalRules.rulesStrings.11>subject_gerund-&gt;compaction de réactions chimiques</BM_ChemicalModules.generalRules.rulesStrings.11>
+  <BM_ChemicalModules.generalRules.rulesStrings.12>subject_gerund-&gt;assemblage d'implants de synthèse chimique</BM_ChemicalModules.generalRules.rulesStrings.12>
+  <BM_ChemicalModules.generalRules.rulesStrings.2>subject_story-&gt;a vu un module [bm_chemical_devices] en action en s’abritant des tirs</BM_ChemicalModules.generalRules.rulesStrings.2>
+  <BM_ChemicalModules.generalRules.rulesStrings.3>subject_story-&gt;a demandé l'aide de plusieurs chimistes de renom lors du développement de nouveaux modèles de modules [bm_chemical_devices]</BM_ChemicalModules.generalRules.rulesStrings.3>
+  <BM_ChemicalModules.generalRules.rulesStrings.4>subject_story-&gt;a démonté un implant de combat et a réutilisé ses pièces pour fabriquer un distributeur de morceaux de sucre ultra-avancé</BM_ChemicalModules.generalRules.rulesStrings.4>
+  <BM_ChemicalModules.generalRules.rulesStrings.5>subject_story-&gt;a utilisé un module émetteur de fumée volé dans une base militaire lorsque la machine à fumée d'un groupe est tombée en panne pendant un concert</BM_ChemicalModules.generalRules.rulesStrings.5>
+  <BM_ChemicalModules.generalRules.rulesStrings.6>subject_story-&gt;a installé un module émetteur de gaz toxique pour se défendre, mais l'a activé accidentellement à bord d'un vaisseau bondé</BM_ChemicalModules.generalRules.rulesStrings.6>
+  <BM_ChemicalModules.generalRules.rulesStrings.7>subject_story-&gt;a utilisé un module de décharge pour griller les mécanoïdes hostiles qui attaquaient la base de la colonie</BM_ChemicalModules.generalRules.rulesStrings.7>
+  <BM_ChemicalModules.generalRules.rulesStrings.8>subject_story-&gt;a été condamné à participer à une guerre en tant que kamikaze, mais en est revenu indemne à plusieurs reprises grâce à un implant caché</BM_ChemicalModules.generalRules.rulesStrings.8>
+  <BM_ChemicalModules.generalRules.rulesStrings.9>bm_chemical_devices-&gt;décharge</BM_ChemicalModules.generalRules.rulesStrings.9>
+  <BM_ChemicalModules.label>chimie compacte</BM_ChemicalModules.label>
+  <BM_MechaniteModules.description>Fabriquez des modules et des implants bioniques capables d’héberger, de maintenir et d’utiliser de petits essaims de mécanites.</BM_MechaniteModules.description>
+  <BM_MechaniteModules.generalRules.rulesStrings.0>subject-&gt;hébergement de mécanites</BM_MechaniteModules.generalRules.rulesStrings.0>
+  <BM_MechaniteModules.generalRules.rulesStrings.1>subject_story-&gt;a vu un criminel émettre une étrange aura qui a embrasé les forces de l'ordre alentour</BM_MechaniteModules.generalRules.rulesStrings.1>
+  <BM_MechaniteModules.generalRules.rulesStrings.10>subject_gerund-&gt;fabrication d’implants alimentés par des mécanites</BM_MechaniteModules.generalRules.rulesStrings.10>
+  <BM_MechaniteModules.generalRules.rulesStrings.11>subject_gerund-&gt;fabrication de modules hébergeant des mécanites</BM_MechaniteModules.generalRules.rulesStrings.11>
+  <BM_MechaniteModules.generalRules.rulesStrings.12>subject_gerund-&gt;assemblage de contrôleurs de mécanites</BM_MechaniteModules.generalRules.rulesStrings.12>
+  <BM_MechaniteModules.generalRules.rulesStrings.2>subject_story-&gt;a été l'une des premières personnes à tester des modèles expérimentaux de modules [bm_mechanite_hosting_devices_attack]</BM_MechaniteModules.generalRules.rulesStrings.2>
+  <BM_MechaniteModules.generalRules.rulesStrings.3>subject_story-&gt;a utilisé un module émetteur d'IEM pour anéantir une escouade de mécanoïdes avec un simple pistolet de piètre qualité</BM_MechaniteModules.generalRules.rulesStrings.3>
+  <BM_MechaniteModules.generalRules.rulesStrings.4>subject_story-&gt;possédait un étrange talent pour soutenir ses coéquipiers, qui s'est révélé provenir d'un implant insolite</BM_MechaniteModules.generalRules.rulesStrings.4>
+  <BM_MechaniteModules.generalRules.rulesStrings.5>subject_story-&gt;contrôlait un essaim personnel de mécanites</BM_MechaniteModules.generalRules.rulesStrings.5>
+  <BM_MechaniteModules.generalRules.rulesStrings.6>subject_story-&gt;a triché lors d’un duel en activant un implant indétectable alimenté par des mécanites</BM_MechaniteModules.generalRules.rulesStrings.6>
+  <BM_MechaniteModules.generalRules.rulesStrings.7>subject_story-&gt;a été tué, puis ramené à la vie grâce à un implant cardiaque expérimental</BM_MechaniteModules.generalRules.rulesStrings.7>
+  <BM_MechaniteModules.generalRules.rulesStrings.8>bm_mechanite_hosting_devices_attack-&gt;amplificateur de frappe</BM_MechaniteModules.generalRules.rulesStrings.8>
+  <BM_MechaniteModules.generalRules.rulesStrings.9>bm_mechanite_hosting_devices_attack-&gt;projecteur</BM_MechaniteModules.generalRules.rulesStrings.9>
+  <BM_MechaniteModules.label>hébergement de mécanites</BM_MechaniteModules.label>
+  <BM_SpacerBionicImplants.description>Produisez des dispositifs avancés qui améliorent et étendent les fonctionnalités des prothèses artificielles.</BM_SpacerBionicImplants.description>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.0>subject-&gt;modules bioniques</BM_SpacerBionicImplants.generalRules.rulesStrings.0>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.1>subject_story-&gt;a travaillé sur divers projets d'amélioration corporelle et perfectionné des modèles que l'on croyait aboutis depuis des années</BM_SpacerBionicImplants.generalRules.rulesStrings.1>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.10>subject_gerund-&gt;personnalisation de prothèses bioniques</BM_SpacerBionicImplants.generalRules.rulesStrings.10>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.11>subject_gerund-&gt;amélioration de prothèses bioniques</BM_SpacerBionicImplants.generalRules.rulesStrings.11>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.12>subject_gerund-&gt;construction de modules bioniques</BM_SpacerBionicImplants.generalRules.rulesStrings.12>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.13>subject_gerund-&gt;assemblage de prothèses bioniques modulaires</BM_SpacerBionicImplants.generalRules.rulesStrings.13>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.14>subject_gerund-&gt;mise en œuvre de la modularité corporelle</BM_SpacerBionicImplants.generalRules.rulesStrings.14>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.2>subject_story-&gt;avait une étrange obsession pour les modifications bioniques et désirait pouvoir modifier son corps à tout moment ; après des années d'expérimentation, ce but a enfin été atteint</BM_SpacerBionicImplants.generalRules.rulesStrings.2>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.3>subject_story-&gt;s'ennuyait de voir les prothèses bioniques réduites à de simples répliques métalliques de la chair et a décidé de leur apporter des améliorations expérimentales</BM_SpacerBionicImplants.generalRules.rulesStrings.3>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.4>subject_story-&gt;a mis au point une méthode particulièrement rapide et indolore pour modifier des prothèses bioniques après leur installation</BM_SpacerBionicImplants.generalRules.rulesStrings.4>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.5>subject_story-&gt;a créé plusieurs modèles de prothèses bioniques modulaires destinées à des usages non militaires</BM_SpacerBionicImplants.generalRules.rulesStrings.5>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.6>subject_story-&gt;a été licencié de plusieurs postes dans le domaine des améliorations corporelles pour avoir tenté à maintes reprises de modifier des modèles produits sans autorisation</BM_SpacerBionicImplants.generalRules.rulesStrings.6>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.7>subject_story-&gt;s'est porté volontaire pour tester des modèles expérimentaux de prothèses bioniques modulaires et a grandement contribué au projet malgré ses connaissances techniques alors limitées</BM_SpacerBionicImplants.generalRules.rulesStrings.7>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.8>subject_story-&gt;a travaillé sur plusieurs projets d'améliorations militaires et mis au point une méthode d'installation d'implants prête à l'emploi</BM_SpacerBionicImplants.generalRules.rulesStrings.8>
+  <BM_SpacerBionicImplants.generalRules.rulesStrings.9>subject_story-&gt;est devenu responsable d'un projet de modification corporelle parce qu'il était le seul à avoir conservé son sens moral</BM_SpacerBionicImplants.generalRules.rulesStrings.9>
+  <BM_SpacerBionicImplants.label>modules bioniques</BM_SpacerBionicImplants.label>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.description>Améliorez les implants et les prothèses bioniques pour animaux à l’aide de divers modules.</BM_SpacerBionicImplants_AnimalModuleInstallation.description>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.0>subject-&gt;modules bioniques pour animaux</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.0>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.1>subject-&gt;implants modulaires pour animaux</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.1>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.10>subject_gerund-&gt;assemblage de bioniques animales modulaires</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.10>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.2>subject-&gt;bionique animale modulaire</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.2>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.3>subject_story-&gt;a utilisé divers implants, modules et procédés de génie génétique afin d'offrir une quasi-immortalité à un animal de compagnie</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.3>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.4>subject_story-&gt;a combattu lors de nombreuses batailles aux côtés d’un warg cyborg</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.4>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.5>subject_story-&gt;a produit de nombreux animaux super-soldats grâce au génie génétique et à l’implantation bionique</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.5>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.6>subject_story-&gt;a travaillé dans une clinique vétérinaire de l'ultremonde spécialisée dans les améliorations cybernétiques</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.6>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.7>subject_story-&gt;a installé un implant de lance-roquettes modifié à un thrumbo</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.7>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.8>subject_gerund-&gt;personnalisation de la bionique animale</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.8>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.9>subject_gerund-&gt;amélioration d’implants pour animaux</BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings.9>
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.label>modules bioniques animaux</BM_SpacerBionicImplants_AnimalModuleInstallation.label>
+  <BM_SpacerBionicImplants_UltratechRepurposing.description>Améliorez les modules bioniques à l’aide de composants provenant d’équipements ultratechnologiques.</BM_SpacerBionicImplants_UltratechRepurposing.description>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.0>subject-&gt;amélioration de modules</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.0>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.1>subject_story-&gt;a analysé des [bm_ultratech_weapons] et reproduit leur technologie pour fabriquer diverses améliorations corporelles destinées au combat</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.1>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.10>bm_ultratech_weapons-&gt;épée plasma</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.10>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.11>bm_ultratech_weapons-&gt;monosabre</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.11>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.12>bm_ultratech_weapons-&gt;marteau Zeus</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.12>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.13>bm_ultratech_weapons-&gt;arme à feu laser</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.13>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.14>bm_ultratech_weapons-&gt;arme laser</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.14>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.15>bm_ultratech_weapons-&gt;sabre laser</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.15>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.16>bm_ultratech_weapons-&gt;toxilame</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.16>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.17>subject_gerund-&gt;réutilisation de composants d'armes ultratechnologiques</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.17>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.18>subject_gerund-&gt;assemblage de modules bioniques de niveau ultratechnologique</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.18>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.2>subject_story-&gt;a appris à réutiliser des armes ultra-avancées abandonnées par des ennemis vaincus pendant une pénurie de ressources</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.2>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.3>subject_story-&gt;a tenté de rétroconcevoir des [bm_ultratech_weapons] et réutilisé leurs composants pour produire des implants</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.3>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.4>subject_story-&gt;a créé des implants de combat uniques à partir de plans de [bm_ultratech_weapons]</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.4>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.5>bm_ultratech_weapons-&gt;arme ultratechnologique</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.5>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.6>bm_ultratech_weapons-&gt;arme à feu de l'ultremonde</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.6>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.7>bm_ultratech_weapons-&gt;hache crypto</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.7>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.8>bm_ultratech_weapons-&gt;arme à feu crypto</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.8>
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.9>bm_ultratech_weapons-&gt;cryptobolter</BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.9>
+  <BM_SpacerBionicImplants_UltratechRepurposing.label>amélioration de modules ultratechnologiques</BM_SpacerBionicImplants_UltratechRepurposing.label>
+  <BM_SubpersonaImplants.description>Produisez des puces cérébrales avancées qui aident l’utilisateur dans diverses tâches.</BM_SubpersonaImplants.description>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.0>subject-&gt;puces de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.0>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.1>subject-&gt;implantation de noyaux de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.1>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.2>subject-&gt;assistants sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.2>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.3>subject-&gt;améliorations cérébrales de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.3>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.4>subject-&gt;biosynchronisation de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.4>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.5>subject_story-&gt;a implanté chirurgicalement une puce de sous-persona à un patient</BM_SubpersonaImplants.generalRules.rulesStrings.5>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.6>subject_story-&gt;a conçu et produit diverses puces d'assistant sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.6>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.7>subject_story-&gt;a récupéré une puce de sous-persona sur un mécanoïde détruit et l'a transformée en assistant portable</BM_SubpersonaImplants.generalRules.rulesStrings.7>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.8>subject_gerund-&gt;implantation de noyaux de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.8>
+  <BM_SubpersonaImplants.generalRules.rulesStrings.9>subject_gerund-&gt;assemblage de puces de sous-persona</BM_SubpersonaImplants.generalRules.rulesStrings.9>
+  <BM_SubpersonaImplants.label>puces auxiliaires de sous-persona</BM_SubpersonaImplants.label>
+</LanguageData>

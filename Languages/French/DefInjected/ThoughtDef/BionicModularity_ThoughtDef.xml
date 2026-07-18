@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_BodyModderPleased.stages.0.description>Une amélioration artificielle pour une amélioration artificielle ? C'est du génie !</BM_BodyModderPleased.stages.0.description>
+  <BM_BodyModderPleased.stages.0.label>l’adepte des modifications corporelles a un module installé</BM_BodyModderPleased.stages.0.label>
+  <BM_BodyModderPleased.stages.1.description>J’aime la tournure que cela prend ; qu’on continue comme ça !</BM_BodyModderPleased.stages.1.description>
+  <BM_BodyModderPleased.stages.1.label>l’adepte des modifications corporelles a deux modules installés</BM_BodyModderPleased.stages.1.label>
+  <BM_BodyModderPleased.stages.2.description>Combien d’autres puis-je en installer ? Y a-t-il une limite ? J'espère bien que ce n'est pas le cas.</BM_BodyModderPleased.stages.2.description>
+  <BM_BodyModderPleased.stages.2.label>l’adepte des modifications corporelles a trois modules installés</BM_BodyModderPleased.stages.2.label>
+  <BM_BodyModderPleased.stages.3.description>Je deviens vraiment quelque chose de plus qu'humain.</BM_BodyModderPleased.stages.3.description>
+  <BM_BodyModderPleased.stages.3.label>l’adepte des modifications corporelles a quatre modules installés</BM_BodyModderPleased.stages.3.label>
+  <BM_BodyModderPleased.stages.4.description>Perfection.</BM_BodyModderPleased.stages.4.description>
+  <BM_BodyModderPleased.stages.4.label>l’adepte des modifications corporelles a plusieurs modules installés</BM_BodyModderPleased.stages.4.label>
+  <BM_BodyPuristBeingALittleCrybaby.stages.0.description>Une amélioration artificielle pour une amélioration artificielle ? Quelle horrible idée.</BM_BodyPuristBeingALittleCrybaby.stages.0.description>
+  <BM_BodyPuristBeingALittleCrybaby.stages.0.label>le puriste corporel a un module installé</BM_BodyPuristBeingALittleCrybaby.stages.0.label>
+  <BM_BodyPuristBeingALittleCrybaby.stages.1.description>Un autre ? Est-ce vraiment nécessaire ?</BM_BodyPuristBeingALittleCrybaby.stages.1.description>
+  <BM_BodyPuristBeingALittleCrybaby.stages.1.label>le puriste corporel a deux modules installés</BM_BodyPuristBeingALittleCrybaby.stages.1.label>
+  <BM_BodyPuristBeingALittleCrybaby.stages.2.description>C’est complètement inutile, je veux que cette chose sorte de mon corps.</BM_BodyPuristBeingALittleCrybaby.stages.2.description>
+  <BM_BodyPuristBeingALittleCrybaby.stages.2.label>le puriste corporel a trois modules installés</BM_BodyPuristBeingALittleCrybaby.stages.2.label>
+  <BM_BodyPuristBeingALittleCrybaby.stages.3.description>La ligne a été franchie il y a si longtemps... Je déteste ça.</BM_BodyPuristBeingALittleCrybaby.stages.3.description>
+  <BM_BodyPuristBeingALittleCrybaby.stages.3.label>le puriste corporel a quatre modules installés</BM_BodyPuristBeingALittleCrybaby.stages.3.label>
+  <BM_BodyPuristBeingALittleCrybaby.stages.4.description>C'est un cauchemar... J'arrive à peine à me reconnaître.</BM_BodyPuristBeingALittleCrybaby.stages.4.description>
+  <BM_BodyPuristBeingALittleCrybaby.stages.4.label>le puriste corporel a plusieurs modules installés</BM_BodyPuristBeingALittleCrybaby.stages.4.label>
+  <BM_BrawlerHappy.stages.0.description>Cela correspond à mon style, j'aime ça.</BM_BrawlerHappy.stages.0.description>
+  <BM_BrawlerHappy.stages.0.label>le bagarreur a un module de combat au corps à corps</BM_BrawlerHappy.stages.0.label>
+  <BM_BrawlerHappy.stages.1.description>Ils correspondent à mon style, je les aime bien.</BM_BrawlerHappy.stages.1.description>
+  <BM_BrawlerHappy.stages.1.label>le bagarreur a deux modules de combat au corps à corps</BM_BrawlerHappy.stages.1.label>
+  <BM_BrawlerHappy.stages.2.description>Ce n'est peut-être pas nécessaire, mais je ne me plains pas !</BM_BrawlerHappy.stages.2.description>
+  <BM_BrawlerHappy.stages.2.label>le bagarreur a trois modules de combat au corps à corps</BM_BrawlerHappy.stages.2.label>
+  <BM_BrawlerHappy.stages.3.description>Je suis complètement armé !</BM_BrawlerHappy.stages.3.description>
+  <BM_BrawlerHappy.stages.3.label>le bagarreur a plusieurs modules de combat au corps à corps</BM_BrawlerHappy.stages.3.label>
+  <BM_BrawlerUnhappy.stages.0.description>Puis-je obtenir autre chose à la place ?</BM_BrawlerUnhappy.stages.0.description>
+  <BM_BrawlerUnhappy.stages.0.label>le bagarreur a un module de combat à distance</BM_BrawlerUnhappy.stages.0.label>
+  <BM_BrawlerUnhappy.stages.1.description>Je dois transporter ces choses stupides. C'est nul.</BM_BrawlerUnhappy.stages.1.description>
+  <BM_BrawlerUnhappy.stages.1.label>le bagarreur a deux modules de combat à distance</BM_BrawlerUnhappy.stages.1.label>
+  <BM_BrawlerUnhappy.stages.2.description>Sérieusement ?</BM_BrawlerUnhappy.stages.2.description>
+  <BM_BrawlerUnhappy.stages.2.label>le bagarreur a trois modules de combat à distance</BM_BrawlerUnhappy.stages.2.label>
+  <BM_BrawlerUnhappy.stages.3.description>Qu'est-ce que je suis censé faire avec ça ?!</BM_BrawlerUnhappy.stages.3.description>
+  <BM_BrawlerUnhappy.stages.3.label>le bagarreur a plusieurs modules de combat à distance</BM_BrawlerUnhappy.stages.3.label>
+  <BM_ChemicalFascinationModules_Drugs.stages.0.description>Un implant produit constamment des drogues pour moi, j’adore ça.</BM_ChemicalFascinationModules_Drugs.stages.0.description>
+  <BM_ChemicalFascinationModules_Drugs.stages.0.label>module chimique</BM_ChemicalFascinationModules_Drugs.stages.0.label>
+  <BM_ChemicalHateModules_Drugs.stages.0.description>Cette chose m'injecte constamment des drogues, c'est horrible.</BM_ChemicalHateModules_Drugs.stages.0.description>
+  <BM_ChemicalHateModules_Drugs.stages.0.label>module chimique</BM_ChemicalHateModules_Drugs.stages.0.label>
+  <BM_ChemicalInterestModules_Drugs.stages.0.description>Un implant produit constamment des drogues pour moi, j’aime ça.</BM_ChemicalInterestModules_Drugs.stages.0.description>
+  <BM_ChemicalInterestModules_Drugs.stages.0.label>module chimique</BM_ChemicalInterestModules_Drugs.stages.0.label>
+  <BM_GreedyGoldenModules.stages.0.description>Ça a dû coûter une petite fortune.</BM_GreedyGoldenModules.stages.0.description>
+  <BM_GreedyGoldenModules.stages.0.label>module doré</BM_GreedyGoldenModules.stages.0.label>
+  <BM_GreedyGoldenModules.stages.1.description>Ils sont si beaux ! Si brillants ! Et si... précieux.</BM_GreedyGoldenModules.stages.1.description>
+  <BM_GreedyGoldenModules.stages.1.label>deux modules dorés</BM_GreedyGoldenModules.stages.1.label>
+  <BM_GreedyGoldenModules.stages.2.description>Ça a dû coûter une fortune !</BM_GreedyGoldenModules.stages.2.description>
+  <BM_GreedyGoldenModules.stages.2.label>trois modules dorés</BM_GreedyGoldenModules.stages.2.label>
+  <BM_GreedyGoldenModules.stages.3.description>Mon corps doit être la chose la plus précieuse et la plus impressionnante ici, comme il se doit !</BM_GreedyGoldenModules.stages.3.description>
+  <BM_GreedyGoldenModules.stages.3.label>recouvert d'or</BM_GreedyGoldenModules.stages.3.label>
+  <BM_PyroUsedFirefoamModule.stages.0.description>C'était tellement nul...</BM_PyroUsedFirefoamModule.stages.0.description>
+  <BM_PyroUsedFirefoamModule.stages.0.label>le pyromane a utilisé un module de mousse anti-incendie</BM_PyroUsedFirefoamModule.stages.0.label>
+  <BM_PyroUsedIncendiaryModule.stages.0.description>C'était amusant !</BM_PyroUsedIncendiaryModule.stages.0.description>
+  <BM_PyroUsedIncendiaryModule.stages.0.label>le pyromane a utilisé un module incendiaire</BM_PyroUsedIncendiaryModule.stages.0.label>
+  <BM_PyromaniacDislikesBukkageModule.stages.0.description>Lutte contre les incendies ? C'est tellement nul.</BM_PyromaniacDislikesBukkageModule.stages.0.description>
+  <BM_PyromaniacDislikesBukkageModule.stages.0.label>le pyromane a un module de mousse anti-incendie</BM_PyromaniacDislikesBukkageModule.stages.0.label>
+  <BM_PyromaniacDislikesBukkageModule.stages.1.description>Je ne veux pas les utiliser. Laissez quelqu'un d'autre s'occuper des incendies.</BM_PyromaniacDislikesBukkageModule.stages.1.description>
+  <BM_PyromaniacDislikesBukkageModule.stages.1.label>le pyromane a deux modules de mousse anti-incendie</BM_PyromaniacDislikesBukkageModule.stages.1.label>
+  <BM_PyromaniacDislikesBukkageModule.stages.2.description>C'est tellement stupide.</BM_PyromaniacDislikesBukkageModule.stages.2.description>
+  <BM_PyromaniacDislikesBukkageModule.stages.2.label>le pyromane a plusieurs modules de mousse anti-incendie</BM_PyromaniacDislikesBukkageModule.stages.2.label>
+  <BM_PyromaniacLikesFlameyModule.stages.0.description>Un joli petit gadget. J'ai hâte de l'utiliser.</BM_PyromaniacLikesFlameyModule.stages.0.description>
+  <BM_PyromaniacLikesFlameyModule.stages.0.label>le pyromane a un module incendiaire</BM_PyromaniacLikesFlameyModule.stages.0.label>
+  <BM_PyromaniacLikesFlameyModule.stages.1.description>Deux gadgets enflammés que j'emporte partout avec moi, j'aime bien.</BM_PyromaniacLikesFlameyModule.stages.1.description>
+  <BM_PyromaniacLikesFlameyModule.stages.1.label>le pyromane possède deux modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.1.label>
+  <BM_PyromaniacLikesFlameyModule.stages.2.description>J'ai tout le temps trois gadgets incendiaires avec moi, je sens leur chaleur.</BM_PyromaniacLikesFlameyModule.stages.2.description>
+  <BM_PyromaniacLikesFlameyModule.stages.2.label>le pyromane possède trois modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.2.label>
+  <BM_PyromaniacLikesFlameyModule.stages.3.description>Tellement chaud, j'aime ça !</BM_PyromaniacLikesFlameyModule.stages.3.description>
+  <BM_PyromaniacLikesFlameyModule.stages.3.label>le pyromane possède quatre modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.3.label>
+  <BM_PyromaniacLikesFlameyModule.stages.4.description>Tout un arsenal de gadgets incendiaires, j’adore !</BM_PyromaniacLikesFlameyModule.stages.4.description>
+  <BM_PyromaniacLikesFlameyModule.stages.4.label>le pyromane possède cinq modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.4.label>
+  <BM_PyromaniacLikesFlameyModule.stages.5.description>Une seule personne devrait-elle avoir autant de puissance de feu ? De toute façon, je ne les rendrai pas !</BM_PyromaniacLikesFlameyModule.stages.5.description>
+  <BM_PyromaniacLikesFlameyModule.stages.5.label>le pyromane possède six modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.5.label>
+  <BM_PyromaniacLikesFlameyModule.stages.6.description>Je suis pratiquement une torche humaine, incroyable !</BM_PyromaniacLikesFlameyModule.stages.6.description>
+  <BM_PyromaniacLikesFlameyModule.stages.6.label>le pyromane possède sept modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.6.label>
+  <BM_PyromaniacLikesFlameyModule.stages.7.description>Il y a tant de façons d’embraser le monde que je ne suis pas sûr de pouvoir résister à la tentation.</BM_PyromaniacLikesFlameyModule.stages.7.description>
+  <BM_PyromaniacLikesFlameyModule.stages.7.label>le pyromane possède huit modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.7.label>
+  <BM_PyromaniacLikesFlameyModule.stages.8.description>Brûle, brûle, brûle, BRÛLE !</BM_PyromaniacLikesFlameyModule.stages.8.description>
+  <BM_PyromaniacLikesFlameyModule.stages.8.label>le pyromane possède neuf modules incendiaires</BM_PyromaniacLikesFlameyModule.stages.8.label>
+  <BM_PyromaniacLikesFlameyModule.stages.9.description>BRÛLE, BRÛLE, BRÛLE, BRÛLE !</BM_PyromaniacLikesFlameyModule.stages.9.description>
+  <BM_PyromaniacLikesFlameyModule.stages.9.label>le pyromane est entièrement amélioré</BM_PyromaniacLikesFlameyModule.stages.9.label>
+  <BM_PyromaniacLikesFlameyTailModule.stages.0.description>C’est formidable d’être accompagné d’un petit être qui partage le même état d’esprit.</BM_PyromaniacLikesFlameyTailModule.stages.0.description>
+  <BM_PyromaniacLikesFlameyTailModule.stages.0.label>le pyromane a un module de tourelle caudale incendiaire</BM_PyromaniacLikesFlameyTailModule.stages.0.label>
+  <BM_SpacerAlcoholSynthesizerUtilityModule.stages.0.description>Ce n’est pas aussi bon qu’un vrai verre, mais ça me détend tout de même. C’est déjà ça.</BM_SpacerAlcoholSynthesizerUtilityModule.stages.0.description>
+  <BM_SpacerAlcoholSynthesizerUtilityModule.stages.0.label>chaleur de l’alcool (synthétisée)</BM_SpacerAlcoholSynthesizerUtilityModule.stages.0.label>
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.stages.0.description>Rapide et inébranlable, craignez-moi !</BM_SpacerGoJuiceSynthesizerUtilityModule.stages.0.description>
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.stages.0.label>effet de la go-juice (synthétisé)</BM_SpacerGoJuiceSynthesizerUtilityModule.stages.0.label>
+  <BM_SpacerPsychiteSynthesizerUtilityModule.stages.0.description>Je me sens plein d'énergie, c'est génial !</BM_SpacerPsychiteSynthesizerUtilityModule.stages.0.description>
+  <BM_SpacerPsychiteSynthesizerUtilityModule.stages.0.label>effet psychite (synthétisé)</BM_SpacerPsychiteSynthesizerUtilityModule.stages.0.label>
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.stages.0.description>Fumer, c'est la moitié du plaisir, mais c'est quand même génial, mec.</BM_SpacerSmokeleafSynthesizerUtilityModule.stages.0.description>
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.stages.0.label>effet de la fumefeuille (synthétisé)</BM_SpacerSmokeleafSynthesizerUtilityModule.stages.0.label>
+  <BM_SpacerTunenodeUtilityModule.stages.0.description>J’ai accès à du matériel d’écoute agréable partout où je vais, j’aime ça.</BM_SpacerTunenodeUtilityModule.stages.0.description>
+  <BM_SpacerTunenodeUtilityModule.stages.0.label>module de syntonisation</BM_SpacerTunenodeUtilityModule.stages.0.label>
+  <BM_SpacerTunenodeUtilityModule.stages.1.description>J'ai accès à du matériel d'écoute agréable partout où je vais et j'arrive à éliminer tous les sons gênants, j'adore ça !</BM_SpacerTunenodeUtilityModule.stages.1.description>
+  <BM_SpacerTunenodeUtilityModule.stages.1.label>module de syntonisation</BM_SpacerTunenodeUtilityModule.stages.1.label>
+  <BM_VoicemodThought.stages.0.label>implant de modulation vocale</BM_VoicemodThought.stages.0.label>
+</LanguageData>

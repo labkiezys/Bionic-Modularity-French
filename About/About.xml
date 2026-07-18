@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Bionic Modularity - Traduction française</name>
+  <author>Kiezys</author>
+  <packageId>kiezys.bionicmodularity.fr</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Traduction française complète de Bionic Modularity et Bionic Modularity - Animals.</description>
+  <modDependencies>
+    <li>
+      <packageId>MrKociak.YABEMBionicModularity</packageId>
+      <displayName>Bionic modularity</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3589154549</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>MrKociak.YABEMBionicModularityAnimals</packageId>
+      <displayName>Bionic modularity - animals</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3589157997</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>MrKociak.YABEMBionicModularity</li>
+    <li>MrKociak.YABEMBionicModularityAnimals</li>
+  </loadAfter>
+</ModMetaData>

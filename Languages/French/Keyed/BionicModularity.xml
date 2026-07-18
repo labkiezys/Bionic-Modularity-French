@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_AltJumpPack_Label>Correction du module de réacteur dorsal</BM_AltJumpPack_Label>
+  <BM_AltJumpPack_ToolTip>Certaines personnes rencontrent un problème avec les modules de réacteur dorsal : les pions bondissent automatiquement vers les ennemis sans en avoir reçu l’ordre. Lorsqu’il est activé, ce paramètre corrige le problème en remplaçant le VERBE de saut par une CAPACITÉ de saut. \n\nIMPORTANT : pour éviter les erreurs lors de l’activation de ce paramètre, vous devez :\n\n1. Charger votre sauvegarde et désinstaller les modules de réacteur dorsal de tous les pions qui en sont équipés\n\n2. Créer une nouvelle sauvegarde et relancer le jeu [le jeu, pas la sauvegarde].\n\n3. Charger la sauvegarde et réinstaller les modules de réacteur dorsal.\n\n\nUne telle modification provoquant des erreurs lorsque des pions de la sauvegarde sont déjà équipés de ces modules, ce paramètre est proposé à titre provisoire. La fonctionnalité sera intégrée « correctement » à la sortie de la version 1.7.</BM_AltJumpPack_ToolTip>
+  <BM_FuelLevel>Niveau de carburant :</BM_FuelLevel>
+  <BM_Omnimodularity_Label>TOUTES les prothèses sont modulaires</BM_Omnimodularity_Label>
+  <BM_Omnimodularity_ToolTip>Lorsqu’il est activé, ce paramètre rend modulaires toutes les prothèses de parties du corps de votre partie. Il ne devrait provoquer aucune erreur, mais peut permettre des combinaisons déséquilibrées. Parfait pour qui souhaite donner des jambes de bois modulaires à ses colons.\n\nCe paramètre nécessite un redémarrage du jeu pour prendre effet.</BM_Omnimodularity_ToolTip>
+  <BM_RefueledWith>Carburant :</BM_RefueledWith>
+  <BM_ResetToDefault>Réinitialiser les paramètres du mod</BM_ResetToDefault>
+  <BM_ResetToDefault_Tooltip>Rétablit les valeurs par défaut des paramètres de ce mod.</BM_ResetToDefault_Tooltip>
+  <BM_SubcoreSyncRateMultiplier_Label>Vitesse de synchronisation des sous-cœurs</BM_SubcoreSyncRateMultiplier_Label>
+  <BM_SubcoreSyncRateMultiplier_Tooltip>Détermine la vitesse à laquelle les implants cérébraux de « sous-persona » améliorent leurs caractéristiques. Avec la valeur par défaut de 1, le processus prend 500 jours en jeu. Une valeur plus élevée accélère la progression.</BM_SubcoreSyncRateMultiplier_Tooltip>
+  <BM_UnBuyableModules_Label>Modules indisponibles à l’achat</BM_UnBuyableModules_Label>
+  <BM_UnBuyableModules_ToolTip>Ce paramètre empêche totalement les marchands d’apporter et de vendre des modules bioniques. Activez-le si vous estimez que les modules diluent trop la sélection d’objets.\n\nCe paramètre nécessite un redémarrage du jeu pour prendre effet.</BM_UnBuyableModules_ToolTip>
+</LanguageData>

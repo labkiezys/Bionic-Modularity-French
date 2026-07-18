@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_BionicModules.label>modules bioniques</BM_BionicModules.label>
+  <BM_BionicModules_AbilitySlot.label>modules d'emplacement de capacité</BM_BionicModules_AbilitySlot.label>
+  <BM_BionicModules_CombatSlot.label>modules d’emplacement de combat</BM_BionicModules_CombatSlot.label>
+  <BM_BionicModules_PowerSlot.label>modules d’emplacement de puissance</BM_BionicModules_PowerSlot.label>
+  <BM_BionicModules_SupportSlot.label>modules d’emplacement de soutien</BM_BionicModules_SupportSlot.label>
+  <BM_BionicModules_UtilitySlot.label>modules d’emplacement utilitaire</BM_BionicModules_UtilitySlot.label>
+  <BM_BionicModules_WorkSlot.label>modules d’emplacement de travail</BM_BionicModules_WorkSlot.label>
+</LanguageData>

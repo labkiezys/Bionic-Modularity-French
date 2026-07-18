@@ -1,0 +1,7 @@
+def_type	key	english_values	occurrences
+RecipeDef	Assemble_BM_SpacerMonoClawCombatModule.description	Assemble a monoclaw combat module. | Assemble a monoslash tail module.	2
+RecipeDef	Assemble_BM_SpacerMonoClawCombatModule.jobString	Making monoclaw module. | Making monoslash tail module.	2
+RecipeDef	Assemble_BM_SpacerMonoClawCombatModule.label	assemble monoclaw module | assemble monoslash tail module	2
+RecipeDef	Assemble_BM_SpacerPlasmaClawCombatModule.description	Assemble a plasmaclaw combat module. | Assemble a plasmaslash tail module.	2
+RecipeDef	Assemble_BM_SpacerPlasmaClawCombatModule.jobString	Making plasmaclaw module. | Making plasmaslash tail module.	2
+RecipeDef	Assemble_BM_SpacerPlasmaClawCombatModule.label	assemble plasmaclaw module | assemble plasmaslash tail module	2
