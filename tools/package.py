@@ -15,7 +15,11 @@ VERSION_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?$")
 
 
 def files_to_package():
-    required = [PROJECT / "About" / "About.xml", PROJECT / "README.md"]
+    required = [
+        PROJECT / "About" / "About.xml",
+        PROJECT / "About" / "Preview.png",
+        PROJECT / "README.md",
+    ]
     required.extend(sorted((PROJECT / "Languages").rglob("*.xml")))
     for path in required:
         if not path.is_file() or path.is_symlink() or PROJECT not in path.resolve().parents:
