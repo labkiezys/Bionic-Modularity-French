@@ -1,12 +1,24 @@
+![Aperçu de Bionic Modularity — traduction française](About/Preview.png)
+
+> [!WARNING]
+> Le mod est encore en développement. Testez les nouvelles versions sur une copie de sauvegarde et signalez les anomalies rencontrées en jeu.
+
 # Bionic Modularity — Traduction française
 
-Traduction française commune pour :
+Traduction française commune de **Bionic Modularity** et **Bionic Modularity - Animals** pour RimWorld 1.6.
 
-- Bionic Modularity (`3589154549`)
-- Bionic Modularity - Animals (`3589157997`)
+## Prérequis
 
-Le mod doit être chargé après les deux mods originaux. Il ne contient aucun code et ne modifie aucune sauvegarde.
+- RimWorld 1.6
+- [Bionic Modularity](https://steamcommunity.com/sharedfiles/filedetails/?id=3589154549)
+- [Bionic Modularity - Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3589157997)
 
-## Organisation du projet
+## Installation
 
-Les copies des mods originaux utilisées pour produire et vérifier la traduction sont archivées dans `source-mods/3589154549` et `source-mods/3589157997`. Ce répertoire de travail n’est pas inclus dans l’archive distribuée.
+1. Téléchargez la dernière archive depuis les [releases GitHub](https://github.com/labkiezys/Bionic-Modularity-French/releases/latest).
+2. Extrayez le dossier dans le répertoire `Mods` de RimWorld.
+3. Activez les deux mods originaux, puis **Bionic Modularity — Traduction française**.
+
+## Signaler un problème
+
+Indiquez le texte concerné, le contexte en jeu et, si possible, joignez une capture d'écran.
