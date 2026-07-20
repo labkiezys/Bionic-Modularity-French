@@ -8,6 +8,7 @@ from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE_MODS = PROJECT / "source-mods"
+RUNTIME_CORRECTIONS = PROJECT / "catalog" / "runtime-corrections.tsv"
 BASE_16 = SOURCE_MODS / "3589154549" / "1.6"
 ANIMALS_16 = SOURCE_MODS / "3589157997" / "1.6"
 
@@ -34,6 +35,64 @@ TRANSLATABLE_TAGS = {
     "label", "description", "jobString", "tipExtra", "tipExtraYellowTitle",
     "labelNoun", "visualLabel", "reportString", "fuelLabelString", "fuelLevelString",
 }
+
+
+def load_runtime_corrections():
+    if not RUNTIME_CORRECTIONS.exists():
+        return []
+    with RUNTIME_CORRECTIONS.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t"))
+    required = {
+        "action", "kind", "def_type", "key", "english", "french", "sources",
+    }
+    if not rows or set(rows[0]) != required:
+        raise ValueError(f"Invalid runtime corrections schema: {RUNTIME_CORRECTIONS}")
+    for row in rows:
+        if row["action"] not in {"add", "remove"}:
+            raise ValueError(f"Invalid runtime correction action: {row['action']}")
+    return rows
+
+
+def catalog_identity(row):
+    return (row["kind"], row["def_type"], row["key"])
+
+
+def apply_runtime_corrections(rows):
+    by_identity = {catalog_identity(row): row for row in rows}
+    for correction in load_runtime_corrections():
+        identity = catalog_identity(correction)
+        if correction["action"] == "remove":
+            if identity not in by_identity:
+                raise ValueError(
+                    f"Runtime removal no longer exists in source catalog: {identity}"
+                )
+            del by_identity[identity]
+            continue
+        existing = by_identity.get(identity)
+        if existing and existing["english"] != correction["english"]:
+            raise ValueError(
+                f"Runtime addition conflicts with source English: {identity}"
+            )
+        by_identity[identity] = {
+            field: correction[field]
+            for field in ["kind", "def_type", "key", "english", "french", "sources"]
+        }
+    return sorted(by_identity.values(), key=catalog_identity)
+
+
+def effective_source_identities():
+    identities = {
+        ("DefInjected", def_type, key)
+        for def_type, key in inventory_defs()
+    }
+    identities.update(("Keyed", "Keyed", key) for key in inventory_keyed())
+    for correction in load_runtime_corrections():
+        identity = catalog_identity(correction)
+        if correction["action"] == "remove":
+            identities.discard(identity)
+        else:
+            identities.add(identity)
+    return identities
 
 
 def child_segment(parent: ET.Element, child: ET.Element) -> str:
@@ -127,18 +186,26 @@ def main():
             "sources": ",".join(sorted({item["source"] for item in occurrences})),
         })
 
+    rows = apply_runtime_corrections(rows)
+
     with (out / "catalog.tsv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["kind", "def_type", "key", "english", "french", "sources"], delimiter="\t")
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=["kind", "def_type", "key", "english", "french", "sources"],
+            delimiter="\t",
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(rows)
     with (out / "conflicts.tsv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, delimiter="\t")
+        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
         writer.writerow(["def_type", "key", "english_values", "occurrences"])
         writer.writerows(conflicts)
     print(f"Catalog: {len(rows)} entries")
     print(f"DefInjected: {sum(row['kind'] == 'DefInjected' for row in rows)}")
     print(f"Keyed: {sum(row['kind'] == 'Keyed' for row in rows)}")
     print(f"Conflicts: {len(conflicts)}")
+    print(f"Runtime corrections: {len(load_runtime_corrections())}")
 
 
 if __name__ == "__main__":

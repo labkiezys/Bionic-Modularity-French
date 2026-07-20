@@ -146,6 +146,7 @@
   <BM_SpacerAnalyzerWorkModule.label>module analyseur</BM_SpacerAnalyzerWorkModule.label>
   <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerAntigrainTrapDeployerAbilityModule.description>Un module de déploiement de piège antigrains installé.</BM_SpacerAntigrainTrapDeployerAbilityModule.description>
   <BM_SpacerAntigrainTrapDeployerAbilityModule.label>module de déploiement de piège antigrains</BM_SpacerAntigrainTrapDeployerAbilityModule.label>
   <BM_SpacerAssaultRifleCombatModule.comps.0.verbProps.0.label>fusil d'assaut</BM_SpacerAssaultRifleCombatModule.comps.0.verbProps.0.label>
@@ -263,10 +264,12 @@
   <BM_SpacerAtmofilterUtilityModule.label>module filtre atmosphérique</BM_SpacerAtmofilterUtilityModule.label>
   <BM_SpacerAtomipowerPowerModule.comps.2.tipExtra>Puissance</BM_SpacerAtomipowerPowerModule.comps.2.tipExtra>
   <BM_SpacerAtomipowerPowerModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAtomipowerPowerModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerAtomipowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAtomipowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerAtomipowerPowerModule.description>Un module de puissance atomique installé.</BM_SpacerAtomipowerPowerModule.description>
   <BM_SpacerAtomipowerPowerModule.label>module de puissance atomique</BM_SpacerAtomipowerPowerModule.label>
   <BM_SpacerAtomipowerPowerModule.stages.0.label>Inactif</BM_SpacerAtomipowerPowerModule.stages.0.label>
   <BM_SpacerAtomipowerPowerModule.stages.1.label>Actif</BM_SpacerAtomipowerPowerModule.stages.1.label>
+  <BM_SpacerAtomipowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAtomipowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerAtomipowerPowerModule_Animal.description>Un module de puissance atomique installé.</BM_SpacerAtomipowerPowerModule_Animal.description>
   <BM_SpacerAtomipowerPowerModule_Animal.label>module de puissance atomique</BM_SpacerAtomipowerPowerModule_Animal.label>
   <BM_SpacerAtomipowerPowerModule_Animal.stages.0.label>Inactif</BM_SpacerAtomipowerPowerModule_Animal.stages.0.label>
@@ -622,10 +625,12 @@
   <BM_SpacerChefWorkModule.label>module de chef</BM_SpacerChefWorkModule.label>
   <BM_SpacerChempowerPowerModule.comps.2.tipExtra>Puissance</BM_SpacerChempowerPowerModule.comps.2.tipExtra>
   <BM_SpacerChempowerPowerModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChempowerPowerModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerChempowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerChempowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerChempowerPowerModule.description>Un module de puissance chimique installé.</BM_SpacerChempowerPowerModule.description>
   <BM_SpacerChempowerPowerModule.label>module de puissance chimique</BM_SpacerChempowerPowerModule.label>
   <BM_SpacerChempowerPowerModule.stages.0.label>Inactif</BM_SpacerChempowerPowerModule.stages.0.label>
   <BM_SpacerChempowerPowerModule.stages.1.label>Actif</BM_SpacerChempowerPowerModule.stages.1.label>
+  <BM_SpacerChempowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerChempowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerChempowerPowerModule_Animal.description>Un module de puissance chimique installé.</BM_SpacerChempowerPowerModule_Animal.description>
   <BM_SpacerChempowerPowerModule_Animal.label>module de puissance chimique</BM_SpacerChempowerPowerModule_Animal.label>
   <BM_SpacerChempowerPowerModule_Animal.stages.0.label>Inactif</BM_SpacerChempowerPowerModule_Animal.stages.0.label>
@@ -751,6 +756,7 @@
   <BM_SpacerCrafterWorkModule.label>module d'artisan</BM_SpacerCrafterWorkModule.label>
   <BM_SpacerCryoprojectorAbilityModule.comps.3.tipExtra>Capacité</BM_SpacerCryoprojectorAbilityModule.comps.3.tipExtra>
   <BM_SpacerCryoprojectorAbilityModule.comps.3.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryoprojectorAbilityModule.comps.3.tipExtraYellowTitle>
+  <BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerCryoprojectorAbilityModule.description>Un module cryoprojecteur installé.</BM_SpacerCryoprojectorAbilityModule.description>
   <BM_SpacerCryoprojectorAbilityModule.label>module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule.label>
   <BM_SpacerCryostrikeSupportModule.comps.1.tipExtra>Soutien</BM_SpacerCryostrikeSupportModule.comps.1.tipExtra>
@@ -774,12 +780,15 @@
   <BM_SpacerCryptoTurretGravdroneAbilityModule_WarmupJammer.labelNoun>échauffement des capacités</BM_SpacerCryptoTurretGravdroneAbilityModule_WarmupJammer.labelNoun>
   <BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtra>
   <BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtraYellowTitle>
+  <BM_SpacerDeadlifeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerDeadlifeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerDeadlifeBurstAbilityModule.description>Un module de décharge de non-vie installé.</BM_SpacerDeadlifeBurstAbilityModule.description>
   <BM_SpacerDeadlifeBurstAbilityModule.label>module de décharge de non-vie</BM_SpacerDeadlifeBurstAbilityModule.label>
   <BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtra>
   <BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtraYellowTitle>
+  <BM_SpacerDeadlifeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerDeadlifeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerDeadlifeSpewerAbilityModule.description>Un module de projection de non-vie installé.</BM_SpacerDeadlifeSpewerAbilityModule.description>
   <BM_SpacerDeadlifeSpewerAbilityModule.label>module de projection de non-vie</BM_SpacerDeadlifeSpewerAbilityModule.label>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerDeadlifeTrapDeployerAbilityModule.description>Un module de déploiement de pièges de non-vie installé.</BM_SpacerDeadlifeTrapDeployerAbilityModule.description>
   <BM_SpacerDeadlifeTrapDeployerAbilityModule.label>module de déploiement de pièges de non-vie</BM_SpacerDeadlifeTrapDeployerAbilityModule.label>
   <BM_SpacerDetoxifierUtilityModule.comps.0.tipExtra>Utilitaire</BM_SpacerDetoxifierUtilityModule.comps.0.tipExtra>
@@ -792,6 +801,7 @@
   <BM_SpacerDevourerUtilityModule.label>module dévoreur</BM_SpacerDevourerUtilityModule.label>
   <BM_SpacerDisruptorFlareAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerDisruptorFlareAbilityModule.comps.2.tipExtra>
   <BM_SpacerDisruptorFlareAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDisruptorFlareAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerDisruptorFlareAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerDisruptorFlareAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerDisruptorFlareAbilityModule.description>Un module de fusée perturbatrice installé.</BM_SpacerDisruptorFlareAbilityModule.description>
   <BM_SpacerDisruptorFlareAbilityModule.label>module de fusée perturbatrice</BM_SpacerDisruptorFlareAbilityModule.label>
   <BM_SpacerDoomsdayRocketLauncherCombatModule.comps.0.verbProps.0.label>lance-roquettes apocalyptique</BM_SpacerDoomsdayRocketLauncherCombatModule.comps.0.verbProps.0.label>
@@ -807,6 +817,7 @@
   <BM_SpacerDrillWorkModule.label>module de forage</BM_SpacerDrillWorkModule.label>
   <BM_SpacerEMPBurstAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerEMPBurstAbilityModule.comps.2.tipExtra>
   <BM_SpacerEMPBurstAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPBurstAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerEMPBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerEMPBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerEMPBurstAbilityModule.description>Un module de rafale IEM installé.</BM_SpacerEMPBurstAbilityModule.description>
   <BM_SpacerEMPBurstAbilityModule.label>module de rafale IEM</BM_SpacerEMPBurstAbilityModule.label>
   <BM_SpacerEMPGrenadeCombatModule.comps.0.verbProps.0.label>grenade IEM</BM_SpacerEMPGrenadeCombatModule.comps.0.verbProps.0.label>
@@ -823,6 +834,7 @@
   <BM_SpacerEMPLauncherCombatModule.label>module lanceur IEM</BM_SpacerEMPLauncherCombatModule.label>
   <BM_SpacerEMPTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerEMPTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerEMPTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerEMPTrapDeployerAbilityModule.description>Un module de déploiement de pièges IEM installé.</BM_SpacerEMPTrapDeployerAbilityModule.description>
   <BM_SpacerEMPTrapDeployerAbilityModule.label>module de déploiement de pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule.label>
   <BM_SpacerEcholocationUtilityModule.comps.0.tipExtra>Utilitaire</BM_SpacerEcholocationUtilityModule.comps.0.tipExtra>
@@ -836,6 +848,7 @@
   <BM_SpacerElbowBladeCombatModule.label>module de lame coudée</BM_SpacerElbowBladeCombatModule.label>
   <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerExplosiveTrapDeployerAbilityModule.description>Un module de déploiement de piège explosif installé.</BM_SpacerExplosiveTrapDeployerAbilityModule.description>
   <BM_SpacerExplosiveTrapDeployerAbilityModule.label>module de déploiement de piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule.label>
   <BM_SpacerFaunacontrollerSubpersonaChip.description>Un sous-persona contrôleur de faune installé.</BM_SpacerFaunacontrollerSubpersonaChip.description>
@@ -954,10 +967,12 @@
   <BM_SpacerFieldWorkModule.label>module de terrain</BM_SpacerFieldWorkModule.label>
   <BM_SpacerFirefoamBurstAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerFirefoamBurstAbilityModule.comps.2.tipExtra>
   <BM_SpacerFirefoamBurstAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFirefoamBurstAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerFirefoamBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerFirefoamBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerFirefoamBurstAbilityModule.description>Un module de projection de mousse anti-incendie installé.</BM_SpacerFirefoamBurstAbilityModule.description>
   <BM_SpacerFirefoamBurstAbilityModule.label>module de projection de mousse anti-incendie</BM_SpacerFirefoamBurstAbilityModule.label>
   <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerFirefoamTrapDeployerAbilityModule.description>Un module de déploiement de pièges à mousse anti-incendie installé.</BM_SpacerFirefoamTrapDeployerAbilityModule.description>
   <BM_SpacerFirefoamTrapDeployerAbilityModule.label>module de déploiement de pièges à mousse anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule.label>
   <BM_SpacerFlashlightUtilityModule.comps.0.tipExtra>Utilitaire</BM_SpacerFlashlightUtilityModule.comps.0.tipExtra>
@@ -978,6 +993,8 @@
   <BM_SpacerFragGrenadeCombatModule.label>module de grenade à fragmentation</BM_SpacerFragGrenadeCombatModule.label>
   <BM_SpacerFuelmakerUtilityModule.comps.2.tipExtra>Utilitaire</BM_SpacerFuelmakerUtilityModule.comps.2.tipExtra>
   <BM_SpacerFuelmakerUtilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFuelmakerUtilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
   <BM_SpacerFuelmakerUtilityModule.description>Un module de fabrication de combustible installé.</BM_SpacerFuelmakerUtilityModule.description>
   <BM_SpacerFuelmakerUtilityModule.label>module de fabrication de combustible</BM_SpacerFuelmakerUtilityModule.label>
   <BM_SpacerGastroanalyzerWorkModule.comps.0.tipExtra>Travail</BM_SpacerGastroanalyzerWorkModule.comps.0.tipExtra>
@@ -1020,10 +1037,13 @@
   <BM_SpacerHemofilterUtilityModule.label>module hémofiltre</BM_SpacerHemofilterUtilityModule.label>
   <BM_SpacerHemomakerUtilityModule.comps.2.tipExtra>Utilitaire</BM_SpacerHemomakerUtilityModule.comps.2.tipExtra>
   <BM_SpacerHemomakerUtilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHemomakerUtilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
   <BM_SpacerHemomakerUtilityModule.description>Un module hémomaker installé.</BM_SpacerHemomakerUtilityModule.description>
   <BM_SpacerHemomakerUtilityModule.label>module hémomaker</BM_SpacerHemomakerUtilityModule.label>
   <BM_SpacerHighExplosiveBurstAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerHighExplosiveBurstAbilityModule.comps.2.tipExtra>
   <BM_SpacerHighExplosiveBurstAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHighExplosiveBurstAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerHighExplosiveBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerHighExplosiveBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerHighExplosiveBurstAbilityModule.description>Un module de décharge hautement explosive installé.</BM_SpacerHighExplosiveBurstAbilityModule.description>
   <BM_SpacerHighExplosiveBurstAbilityModule.label>module de décharge hautement explosive</BM_SpacerHighExplosiveBurstAbilityModule.label>
   <BM_SpacerHoverUtilityModule.comps.1.tipExtra>\n - Insensible au terrain</BM_SpacerHoverUtilityModule.comps.1.tipExtra>
@@ -1034,6 +1054,7 @@
   <BM_SpacerHoverUtilityModule.label>module de survol</BM_SpacerHoverUtilityModule.label>
   <BM_SpacerHunterDroneDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerHunterDroneDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerHunterDroneDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHunterDroneDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerHunterDroneDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerHunterDroneDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerHunterDroneDeployerAbilityModule.description>Un module de déploiement de drones chasseurs installé.</BM_SpacerHunterDroneDeployerAbilityModule.description>
   <BM_SpacerHunterDroneDeployerAbilityModule.label>module de déploiement de drones chasseurs</BM_SpacerHunterDroneDeployerAbilityModule.label>
   <BM_SpacerImmunoenhancerUtilityModule.comps.0.tipExtra>Utilitaire</BM_SpacerImmunoenhancerUtilityModule.comps.0.tipExtra>
@@ -1042,6 +1063,7 @@
   <BM_SpacerImmunoenhancerUtilityModule.label>module immunostimulateur</BM_SpacerImmunoenhancerUtilityModule.label>
   <BM_SpacerIncendiaryBurstAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerIncendiaryBurstAbilityModule.comps.2.tipExtra>
   <BM_SpacerIncendiaryBurstAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryBurstAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerIncendiaryBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerIncendiaryBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerIncendiaryBurstAbilityModule.description>Un module de rafale incendiaire installé.</BM_SpacerIncendiaryBurstAbilityModule.description>
   <BM_SpacerIncendiaryBurstAbilityModule.label>module de rafale incendiaire</BM_SpacerIncendiaryBurstAbilityModule.label>
   <BM_SpacerIncendiaryLauncherCombatModule.comps.0.verbProps.0.label>lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.comps.0.verbProps.0.label>
@@ -1052,6 +1074,7 @@
   <BM_SpacerIncendiaryLauncherCombatModule.label>module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.label>
   <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerIncendiaryTrapDeployerAbilityModule.description>Un module de déploiement de pièges incendiaires installé.</BM_SpacerIncendiaryTrapDeployerAbilityModule.description>
   <BM_SpacerIncendiaryTrapDeployerAbilityModule.label>module de déploiement de pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule.label>
   <BM_SpacerJumpPackAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerJumpPackAbilityModule.comps.0.tipExtra>
@@ -1081,10 +1104,13 @@
   <BM_SpacerLeapAbilityModule_WarmupJammer.labelNoun>échauffement des capacités</BM_SpacerLeapAbilityModule_WarmupJammer.labelNoun>
   <BM_SpacerLeathermakerUtilityModule.comps.2.tipExtra>Utilitaire</BM_SpacerLeathermakerUtilityModule.comps.2.tipExtra>
   <BM_SpacerLeathermakerUtilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLeathermakerUtilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
   <BM_SpacerLeathermakerUtilityModule.description>Un module maroquinier installé.</BM_SpacerLeathermakerUtilityModule.description>
   <BM_SpacerLeathermakerUtilityModule.label>module maroquinier</BM_SpacerLeathermakerUtilityModule.label>
   <BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtra>
   <BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtraYellowTitle>
+  <BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerLowShieldDeployerAbilityModule.description>Un module de déploiement de bouclier bas installé.</BM_SpacerLowShieldDeployerAbilityModule.description>
   <BM_SpacerLowShieldDeployerAbilityModule.label>module de déploiement de bouclier bas</BM_SpacerLowShieldDeployerAbilityModule.label>
   <BM_SpacerLungRotImmunizerSupportModule.comps.0.tipExtra>\n -Pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.comps.0.tipExtra>
@@ -1095,6 +1121,7 @@
   <BM_SpacerLungRotImmunizerSupportModule.label>module d'immunisation contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.label>
   <BM_SpacerMagprojectorAbilityModule.comps.3.tipExtra>Capacité</BM_SpacerMagprojectorAbilityModule.comps.3.tipExtra>
   <BM_SpacerMagprojectorAbilityModule.comps.3.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagprojectorAbilityModule.comps.3.tipExtraYellowTitle>
+  <BM_SpacerMagprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerMagprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerMagprojectorAbilityModule.description>Un module de projecteur magnétique installé.</BM_SpacerMagprojectorAbilityModule.description>
   <BM_SpacerMagprojectorAbilityModule.label>module de projecteur magnétique</BM_SpacerMagprojectorAbilityModule.label>
   <BM_SpacerMagstrikeSupportModule.comps.1.tipExtra>Soutien</BM_SpacerMagstrikeSupportModule.comps.1.tipExtra>
@@ -1117,6 +1144,8 @@
   <BM_SpacerMalariaImmunizerSupportModule.label>module de vaccination contre le paludisme</BM_SpacerMalariaImmunizerSupportModule.label>
   <BM_SpacerMeatmakerUtilityModule.comps.2.tipExtra>Utilitaire</BM_SpacerMeatmakerUtilityModule.comps.2.tipExtra>
   <BM_SpacerMeatmakerUtilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMeatmakerUtilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
   <BM_SpacerMeatmakerUtilityModule.description>Un module producteur de viande installé.</BM_SpacerMeatmakerUtilityModule.description>
   <BM_SpacerMeatmakerUtilityModule.label>module producteur de viande</BM_SpacerMeatmakerUtilityModule.label>
   <BM_SpacerMechanalyzerWorkModule.comps.0.tipExtra>Travail</BM_SpacerMechanalyzerWorkModule.comps.0.tipExtra>
@@ -1240,6 +1269,7 @@
   <BM_SpacerMedicWorkModule.label>module médical</BM_SpacerMedicWorkModule.label>
   <BM_SpacerMedprojectorAbilityModule.comps.3.tipExtra>Capacité</BM_SpacerMedprojectorAbilityModule.comps.3.tipExtra>
   <BM_SpacerMedprojectorAbilityModule.comps.3.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMedprojectorAbilityModule.comps.3.tipExtraYellowTitle>
+  <BM_SpacerMedprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerMedprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerMedprojectorAbilityModule.description>Un module projecteur médical installé.</BM_SpacerMedprojectorAbilityModule.description>
   <BM_SpacerMedprojectorAbilityModule.label>module projecteur médical</BM_SpacerMedprojectorAbilityModule.label>
   <BM_SpacerMindreaderWorkModule.comps.0.tipExtra>Travail</BM_SpacerMindreaderWorkModule.comps.0.tipExtra>
@@ -1738,6 +1768,7 @@
   <BM_SpacerPumpShotgunCombatModule.label>module de fusil à pompe</BM_SpacerPumpShotgunCombatModule.label>
   <BM_SpacerPyroprojectorAbilityModule.comps.3.tipExtra>Capacité</BM_SpacerPyroprojectorAbilityModule.comps.3.tipExtra>
   <BM_SpacerPyroprojectorAbilityModule.comps.3.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyroprojectorAbilityModule.comps.3.tipExtraYellowTitle>
+  <BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerPyroprojectorAbilityModule.description>Un module pyroprojecteur installé.</BM_SpacerPyroprojectorAbilityModule.description>
   <BM_SpacerPyroprojectorAbilityModule.label>module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule.label>
   <BM_SpacerPyrostrikeSupportModule.comps.1.tipExtra>Soutien</BM_SpacerPyrostrikeSupportModule.comps.1.tipExtra>
@@ -1754,6 +1785,7 @@
   <BM_SpacerPyroweaveSupportModule.label>module de pyrotissage</BM_SpacerPyroweaveSupportModule.label>
   <BM_SpacerRadprojectorAbilityModule.comps.3.tipExtra>Capacité</BM_SpacerRadprojectorAbilityModule.comps.3.tipExtra>
   <BM_SpacerRadprojectorAbilityModule.comps.3.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerRadprojectorAbilityModule.comps.3.tipExtraYellowTitle>
+  <BM_SpacerRadprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerRadprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerRadprojectorAbilityModule.description>Un module radioprojecteur installé.</BM_SpacerRadprojectorAbilityModule.description>
   <BM_SpacerRadprojectorAbilityModule.label>module radioprojecteur</BM_SpacerRadprojectorAbilityModule.label>
   <BM_SpacerRangerCombatModule.comps.0.tipExtra>Combat</BM_SpacerRangerCombatModule.comps.0.tipExtra>
@@ -1897,6 +1929,7 @@
   <BM_SpacerSleepingSicknessImmunizerSupportModule.label>module de vaccination contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule.label>
   <BM_SpacerSmokeBurstAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerSmokeBurstAbilityModule.comps.2.tipExtra>
   <BM_SpacerSmokeBurstAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeBurstAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerSmokeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerSmokeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerSmokeBurstAbilityModule.description>Un module de décharge de fumée installé.</BM_SpacerSmokeBurstAbilityModule.description>
   <BM_SpacerSmokeBurstAbilityModule.label>module de décharge de fumée</BM_SpacerSmokeBurstAbilityModule.label>
   <BM_SpacerSmokeLauncherCombatModule.comps.0.verbProps.0.label>lanceur de fumée</BM_SpacerSmokeLauncherCombatModule.comps.0.verbProps.0.label>
@@ -1907,10 +1940,12 @@
   <BM_SpacerSmokeLauncherCombatModule.label>module lance-fumée</BM_SpacerSmokeLauncherCombatModule.label>
   <BM_SpacerSmokeSpewerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerSmokeSpewerAbilityModule.comps.2.tipExtra>
   <BM_SpacerSmokeSpewerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeSpewerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerSmokeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerSmokeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerSmokeSpewerAbilityModule.description>Un module de projection de fumée installé.</BM_SpacerSmokeSpewerAbilityModule.description>
   <BM_SpacerSmokeSpewerAbilityModule.label>module de projection de fumée</BM_SpacerSmokeSpewerAbilityModule.label>
   <BM_SpacerSmokeTrapDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerSmokeTrapDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerSmokeTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeTrapDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerSmokeTrapDeployerAbilityModule.description>Un module de déploiement de piège à fumée installé.</BM_SpacerSmokeTrapDeployerAbilityModule.description>
   <BM_SpacerSmokeTrapDeployerAbilityModule.label>module de déploiement de piège à fumée</BM_SpacerSmokeTrapDeployerAbilityModule.label>
   <BM_SpacerSmokeleafSynthesizerUtilityModule.comps.1.tipExtra>Fourniture de produits chimiques pour la dépendance génétiquement induite :</BM_SpacerSmokeleafSynthesizerUtilityModule.comps.1.tipExtra>
@@ -2142,6 +2177,7 @@
   <BM_SpacerTornadoGeneratorAbilityModule.label>module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.label>
   <BM_SpacerToxBurstAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerToxBurstAbilityModule.comps.0.tipExtra>
   <BM_SpacerToxBurstAbilityModule.comps.0.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerToxBurstAbilityModule.comps.0.tipExtraYellowTitle>
+  <BM_SpacerToxBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerToxBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerToxBurstAbilityModule.description>Un module de rafale toxique installé.</BM_SpacerToxBurstAbilityModule.description>
   <BM_SpacerToxBurstAbilityModule.label>module de rafale toxique</BM_SpacerToxBurstAbilityModule.label>
   <BM_SpacerToxGrenadeCombatModule.comps.0.verbProps.0.label>grenade toxique</BM_SpacerToxGrenadeCombatModule.comps.0.verbProps.0.label>
@@ -2152,8 +2188,10 @@
   <BM_SpacerToxGrenadeCombatModule.label>module de grenade toxique</BM_SpacerToxGrenadeCombatModule.label>
   <BM_SpacerToxSpewerAbilityModule.comps.0.tipExtra>Capacité</BM_SpacerToxSpewerAbilityModule.comps.0.tipExtra>
   <BM_SpacerToxSpewerAbilityModule.comps.0.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerToxSpewerAbilityModule.comps.0.tipExtraYellowTitle>
+  <BM_SpacerToxSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerToxSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerToxSpewerAbilityModule.description>Un module de pulvérisation de toxines installé.</BM_SpacerToxSpewerAbilityModule.description>
   <BM_SpacerToxSpewerAbilityModule.label>module de pulvérisation de toxines</BM_SpacerToxSpewerAbilityModule.label>
+  <BM_SpacerToxTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerToxTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerToxTrapDeployerAbilityModule.description>Un module de déploiement de pièges toxiques installé.</BM_SpacerToxTrapDeployerAbilityModule.description>
   <BM_SpacerToxTrapDeployerAbilityModule.label>module de déploiement de pièges toxiques</BM_SpacerToxTrapDeployerAbilityModule.label>
   <BM_SpacerToxbombLauncherCombatModule.comps.0.verbProps.0.label>lanceur de bombes toxiques</BM_SpacerToxbombLauncherCombatModule.comps.0.verbProps.0.label>
@@ -2174,6 +2212,7 @@
   <BM_SpacerTunenodeUtilityModule.label>module de syntonisation</BM_SpacerTunenodeUtilityModule.label>
   <BM_SpacerTurretDeployerAbilityModule.comps.2.tipExtra>Capacité</BM_SpacerTurretDeployerAbilityModule.comps.2.tipExtra>
   <BM_SpacerTurretDeployerAbilityModule.comps.2.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerTurretDeployerAbilityModule.comps.2.tipExtraYellowTitle>
+  <BM_SpacerTurretDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerTurretDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
   <BM_SpacerTurretDeployerAbilityModule.description>Un module de déploiement de tourelle installé.</BM_SpacerTurretDeployerAbilityModule.description>
   <BM_SpacerTurretDeployerAbilityModule.label>module de déploiement de tourelle</BM_SpacerTurretDeployerAbilityModule.label>
   <BM_SpacerVacbreathUtilityModule.comps.0.tipExtra>Utilitaire</BM_SpacerVacbreathUtilityModule.comps.0.tipExtra>

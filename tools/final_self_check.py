@@ -8,7 +8,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "catalog.tsv"
-ARCHIVE = ROOT / "dist" / "BionicModularity-French-1.0.0.zip"
+if len(sys.argv) > 2:
+    raise SystemExit("Usage: final_self_check.py [archive.zip]")
+ARCHIVE = (
+    Path(sys.argv[1]).resolve()
+    if len(sys.argv) == 2
+    else ROOT / "dist" / "BionicModularity-French-1.0.0.zip"
+)
 
 rows = list(csv.DictReader(CATALOG.open(encoding="utf-8"), delimiter="\t"))
 errors: list[str] = []
@@ -64,7 +70,11 @@ for r in powerstrike_rows:
         errors.append(f"ancien nom PowerStrike: {r['key']}")
 
 expected_xml = sorted(
-    [ROOT / "About" / "About.xml", ROOT / "README.md"]
+    [
+        ROOT / "About" / "About.xml",
+        ROOT / "About" / "Preview.png",
+        ROOT / "README.md",
+    ]
     + list((ROOT / "Languages").rglob("*.xml"))
 )
 with zipfile.ZipFile(ARCHIVE) as zf:

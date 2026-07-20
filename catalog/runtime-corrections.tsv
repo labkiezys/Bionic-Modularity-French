@@ -1,0 +1,689 @@
+action	kind	def_type	key	english	french	sources
+remove	DefInjected	ResearchProjectDef	BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings.18	subject_gerund->assembling ultratech-level bionic modules	subject_gerund->assemblage de modules bioniques de niveau ultratechnologique	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAestheticUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAestheticUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAirwireUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAirwireUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAlcoholSynthesizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAlcoholSynthesizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAnalyzerWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAnalyzerWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAntigrainTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAntigrainTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAssaultRifleCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAssaultRifleCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAtmofilterUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAtmofilterUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAtomipowerPowerModule.comps.0.tipExtra	Power	Puissance	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAtomipowerPowerModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAutopistolCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerAutopistolCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerBiowelderUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerBiowelderUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerBrawlerCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerBrawlerCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCarrierUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCarrierUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChainShotgunCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChainShotgunCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChargeLanceCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChargeLanceCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChargeRifleCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChargeRifleCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChefWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChefWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChempowerPowerModule.comps.0.tipExtra	Power	Puissance	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerChempowerPowerModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCoagulatorUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCoagulatorUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerConstructorWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerConstructorWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCoolerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCoolerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCrafterWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCrafterWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryoprojectorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryoprojectorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryostrikeSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryostrikeSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryoweaveSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryoweaveSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryptoTurretGravdroneAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerCryptoTurretGravdroneAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeSpewerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDetoxifierUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDetoxifierUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDevourerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDevourerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDisruptorFlareAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDisruptorFlareAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDoomsdayRocketLauncherCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDoomsdayRocketLauncherCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDrillWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerDrillWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPGrenadeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPGrenadeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPLauncherCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPLauncherCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEMPTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEcholocationUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerEcholocationUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerElbowBladeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerElbowBladeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerExplosiveTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerExplosiveTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFertilityAdjusterUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFertilityAdjusterUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFieldWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFieldWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFirefoamBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFirefoamBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFirefoamTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFirefoamTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFlashlightUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFlashlightUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFluImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFluImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFragGrenadeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFragGrenadeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFuelmakerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerFuelmakerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGastroanalyzerWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGastroanalyzerWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGastrosterilizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGastrosterilizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGoJuiceSynthesizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGoJuiceSynthesizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGutWormsImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerGutWormsImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHandTalonCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHandTalonCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHeaterUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHeaterUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHeavySMGCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHeavySMGCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHemofilterUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHemofilterUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHemomakerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHemomakerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHighExplosiveBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHighExplosiveBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHoverUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHoverUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHunterDroneDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerHunterDroneDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerImmunoenhancerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerImmunoenhancerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryLauncherCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryLauncherCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerJumpPackAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerJumpPackAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerKneeSpikeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerKneeSpikeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLMGCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLMGCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLeapAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLeapAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLeathermakerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLeathermakerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLowShieldDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLungRotImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerLungRotImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagprojectorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagprojectorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagstrikeSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagstrikeSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagweaveSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMagweaveSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMalariaImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMalariaImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMeatmakerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMeatmakerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMechanalyzerWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMechanalyzerWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMecharrayUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMecharrayUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMechsensorWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMechsensorWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMedicWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMedicWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMedprojectorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMedprojectorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMindreaderWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMindreaderWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMiniTurretGravdroneAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMiniTurretGravdroneAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMinigunCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMinigunCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoBladeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoBladeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoClawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoClawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoFangCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoFangCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoSawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoSawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoslashHornCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoslashHornCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoslashTailCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMonoslashTailCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMuscleParasitesImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerMuscleParasitesImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerNuclearJumpPackAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerNuclearJumpPackAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerNuclearUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerNuclearUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalBombardmentAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalBombardmentAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalMechClusterAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalMechClusterAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalPowerBeamAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOrbitalPowerBeamAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOverdoseImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerOverdoseImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlagueImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlagueImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaBladeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaBladeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaClawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaClawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaFangCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaFangCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaSawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaSawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaslashHornCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaslashHornCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaslashTailCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPlasmaslashTailCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerBladeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerBladeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerClawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerClawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerFangCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerFangCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerFistCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerFistCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerKickCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerKickCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerSawCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerSawCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerSlashHornCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerSlashHornCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerStrikeHornCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerStrikeHornCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerslashTailCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerslashTailCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerstrikeTailCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPowerstrikeTailCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPsychiteSynthesizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPsychiteSynthesizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPumpShotgunCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPumpShotgunCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyroprojectorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyroprojectorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyrostrikeSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyrostrikeSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyroweaveSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerPyroweaveSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRadprojectorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRadprojectorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRangerCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRangerCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerReprocessorUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerReprocessorUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerResurrectorSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerResurrectorSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRevenantVertebraeAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerRevenantVertebraeAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerScariaImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerScariaImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSilenceUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSilenceUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSleepingSicknessImmunizerSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSleepingSicknessImmunizerSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeLauncherCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeLauncherCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeSpewerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeSpewerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeleafSynthesizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSmokeleafSynthesizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSniperRifleCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerSniperRifleCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTamerWorkModule.comps.0.tipExtra	Work	Travail	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTamerWorkModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTornadoGeneratorAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTornadoGeneratorAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxBurstAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxBurstAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxGrenadeCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxGrenadeCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxSpewerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxSpewerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxTrapDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxTrapDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxbombLauncherCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxbombLauncherCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxweaveSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerToxweaveSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTunenodeUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTunenodeUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTurretDeployerAbilityModule.comps.0.tipExtra	Ability	Capacité	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerTurretDeployerAbilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVacbreathUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVacbreathUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomFangsCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomFangsCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomTalonCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomTalonCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomstrikeSupportModule.comps.0.tipExtra	Support	Soutien	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVenomstrikeSupportModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVoicemodUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerVoicemodUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerWakeUpSynthesizerUtilityModule.comps.0.tipExtra	Utility	Utilitaire	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerWakeUpSynthesizerUtilityModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeusFangCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeusFangCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeusfistCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeusfistCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeuskickCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeuskickCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeustrikeHornCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeustrikeHornCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeustrikeTailCombatModule.comps.0.tipExtra	Combat	Combat	runtime-report-2026-07-20
+remove	DefInjected	ThingDef	BM_SpacerZeustrikeTailCombatModule.comps.0.tipExtraYellowTitle	Occupies slot:	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	DamageDef	BM_SmokeSilent.deathMessage	{0} has been killed.	{0} a été tué.	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerHunterDroneDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerTurretDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerDisruptorFlareAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerDeadlifeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerDeadlifeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerToxBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerToxTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerToxSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString	Resource Produced:	Ressource produite :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString	Resource Amount:	Quantité de ressource :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerChempowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerChempowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerAtomipowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerAtomipowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerHighExplosiveBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerFirefoamBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerSmokeBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerEMPBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerIncendiaryBurstAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerSmokeSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString	Resource Produced:	Ressource produite :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString	Resource Amount:	Quantité de ressource :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerMagprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerMedprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerRadprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString	Fuel level:	Niveau de carburant :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString	Resource Produced:	Ressource produite :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString	Resource Amount:	Quantité de ressource :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString	Resource Produced:	Ressource produite :	runtime-report-2026-07-20
+add	DefInjected	HediffDef	BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString	Resource Amount:	Quantité de ressource :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCryptoTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Gravdrone_Gun_CryptoTurret.verbs.Verb_Shoot.label	gravdrone cryptostinger	cryptostinger gravdrone	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHunterDroneDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHoverUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMiniTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Gravdrone_Gun_MiniTurret.verbs.Verb_Shoot.label	gravdrone mini-turret gun	canon à mini-tourelle gravdrone	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerVacbreathUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerRevenantVertebraeAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerTurretDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDisruptorFlareAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDeadlifeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDeadlifeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxbombLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMecharrayUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAirwireUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMechanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMechsensorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHemomakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFertilityAdjusterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerJumpPackAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerNuclearJumpPackAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerZeustrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHandTalonCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerElbowBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerVenomTalonCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerZeusfistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerLowShieldDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerOrbitalMechClusterAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerKneeSpikeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerZeuskickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerVenomFangsCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerZeusFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAestheticUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerGastroanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerChempowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAtomipowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDoomsdayRocketLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMinigunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerChainShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerLMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSniperRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPumpShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHeavySMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAssaultRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerEMPLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerIncendiaryLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSmokeLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerFistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerChargeRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerChargeLanceCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDrillWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFieldWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAnalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCrafterWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerConstructorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerChefWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMedicWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerExplosiveTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAntigrainTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFirefoamTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSmokeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerEMPTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerOrbitalBombardmentAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerOrbitalPowerBeamAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerTornadoGeneratorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAutopistolCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHighExplosiveBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFirefoamBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSmokeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerEMPBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerIncendiaryBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPyroweaveSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMagweaveSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCryoweaveSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerToxweaveSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerLeapAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFragGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerEMPGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerKickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCarrierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFlashlightUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerTunenodeUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerEcholocationUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerBrawlerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerRangerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerTamerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMindreaderWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerSlashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerStrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSilenceUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDevourerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerVoicemodUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerResurrectorSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHemofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerBiowelderUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCoagulatorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerDetoxifierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerOverdoseImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerScariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlagueImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMalariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSleepingSicknessImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerGutWormsImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMuscleParasitesImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFluImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerLungRotImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerImmunoenhancerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAlcoholSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPsychiteSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSmokeleafSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerGoJuiceSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerWakeUpSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerSmokeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerAtmofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerHeaterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCoolerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerGastrosterilizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerReprocessorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerNuclearUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerFuelmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Pyro_Secondary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Pyro_Primary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPyroprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Mag_Secondary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Mag_Primary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMagprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Med_Secondary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Med_Primary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMedprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Rad_Secondary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Rad_Primary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerRadprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Cryo_Secondary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_Mote_AuraBoost_Cryo_Primary.label	Mote	Particule	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCryoprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPlasmaslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMonoslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerZeustrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPowerstrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMeatmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerLeathermakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerPyrostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerCryostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerMagstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	ThingDef	BM_SpacerVenomstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle	Occupies slot: 	Occupe l’emplacement :	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_Gravdrone_CryptoTurret.comps.CompRequiresLackOfHediff.reason	Ability warming up	Capacité en cours de préparation	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.label	deploy hunter drone	déployer un drone chasseur	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.description	Launch and deploy a hunter drone.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un drone chasseur.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.label	deploy hunter drone	déployer un drone chasseur	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.description	Launch and deploy a hunter drone.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un drone chasseur.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.label	deploy hunter drone	déployer un drone chasseur	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.description	Launch and deploy a hunter drone.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un drone chasseur.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.label	deploy hunter drone	déployer un drone chasseur	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.description	Launch and deploy a hunter drone.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un drone chasseur.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_Gravdrone_MiniTurret.comps.CompRequiresLackOfHediff.reason	Ability warming up	Capacité en cours de préparation	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_One.label	deploy turret	déployer une tourelle	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_One.description	Launch and deploy a turret.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie une tourelle.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Two.label	deploy turret	déployer une tourelle	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Two.description	Launch and deploy a turret.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie une tourelle.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Three.label	deploy turret	déployer une tourelle	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Three.description	Launch and deploy a turret.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie une tourelle.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Four.label	deploy turret	déployer une tourelle	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Four.description	Launch and deploy a turret.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie une tourelle.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerTurretDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.label	deploy deadlife trap	déployer un piège de poussière morte	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.description	Launch and deploy a deadlife IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège de poussière morte.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.label	deploy deadlife trap	déployer un piège de poussière morte	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy a deadlife IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège de poussière morte.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.label	deploy deadlife trap	déployer un piège de poussière morte	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy a deadlife IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège de poussière morte.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.label	deploy deadlife trap	déployer un piège de poussière morte	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy a deadlife IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège de poussière morte.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerDeadlifeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_One.label	deploy tox trap	déployer un piège toxique	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_One.description	Launch and deploy a tox IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège toxique.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.label	deploy tox trap	déployer un piège toxique	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy a tox IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège toxique.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.label	deploy tox trap	déployer un piège toxique	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy a tox IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège toxique.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.label	deploy tox trap	déployer un piège toxique	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy a tox IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège toxique.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerToxSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerNuclearJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.label	deploy explosive trap	déployer un piège explosif	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.description	Launch and deploy an explosive IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège explosif.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.label	deploy explosive trap	déployer un piège explosif	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy an explosive IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège explosif.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.label	deploy explosive trap	déployer un piège explosif	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy an explosive IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège explosif.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.label	deploy explosive trap	déployer un piège explosif	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy an explosive IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège explosif.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.label	deploy antigrain trap	déployer un piège antigrain	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.description	Launch and deploy an antigrain warhead IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à ogive antigrain.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.label	deploy antigrain trap	déployer un piège antigrain	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy an antigrain warhead IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à ogive antigrain.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.label	deploy antigrain trap	déployer un piège antigrain	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy an antigrain warhead IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à ogive antigrain.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.label	deploy antigrain trap	déployer un piège antigrain	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy an antigrain warhead IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à ogive antigrain.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.label	deploy firefoam trap	déployer un piège à mousse anti-incendie	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.description	Launch and deploy a firefoam IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à mousse anti-incendie.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.label	deploy firefoam trap	déployer un piège à mousse anti-incendie	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy a firefoam IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à mousse anti-incendie.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.label	deploy firefoam trap	déployer un piège à mousse anti-incendie	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy a firefoam IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à mousse anti-incendie.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.label	deploy firefoam trap	déployer un piège à mousse anti-incendie	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy a firefoam IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège à mousse anti-incendie.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.label	deploy smoke trap	déployer un piège fumigène	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.description	Launch and deploy a smoke IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège fumigène.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.label	deploy smoke trap	déployer un piège fumigène	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy a smoke IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège fumigène.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.label	deploy smoke trap	déployer un piège fumigène	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy a smoke IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège fumigène.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.label	deploy smoke trap	déployer un piège fumigène	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy a smoke IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège fumigène.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.label	deploy EMP trap	déployer un piège IEM	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.description	Launch and deploy an EMP IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège IEM.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.label	deploy EMP trap	déployer un piège IEM	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy an EMP IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège IEM.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.label	deploy EMP trap	déployer un piège IEM	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy an EMP IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège IEM.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.label	deploy EMP trap	déployer un piège IEM	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy an EMP IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège IEM.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.label	deploy incendiary trap	déployer un piège incendiaire	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.description	Launch and deploy an incendiary IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège incendiaire.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.label	deploy incendiary trap	déployer un piège incendiaire	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.description	Launch and deploy an incendiary IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège incendiaire.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.label	deploy incendiary trap	déployer un piège incendiaire	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.description	Launch and deploy an incendiary IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège incendiaire.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.label	deploy incendiary trap	déployer un piège incendiaire	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.description	Launch and deploy an incendiary IED trap.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	Lance et déploie un piège incendiaire.\n\n<i><color=#66E0E4FF>Bionic modularity</color></i>	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHighExplosiveBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHighExplosiveBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHighExplosiveBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerHighExplosiveBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerFirefoamBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerEMPBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerIncendiaryBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLeapAbilityModule_One.comps.CompRequiresLackOfHediff.reason	Ability warming up	Capacité en cours de préparation	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerLeapAbilityModule_Two.comps.CompRequiresLackOfHediff.reason	Ability warming up	Capacité en cours de préparation	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_SpacerSmokeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_AuraModule_Attack_Pyro.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_AuraModule_Attack_Mag.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_AuraModule_Attack_Med.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_AuraModule_Attack_Rad.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20
+add	DefInjected	AbilityDef	BM_AuraModule_Attack_Cryo.comps.CompRequiresHediffFuel.noFuel	No fuel available.	Aucun carburant disponible.	runtime-report-2026-07-20

@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
-from generate_catalog import inventory_defs, inventory_keyed
+from generate_catalog import effective_source_identities, load_runtime_corrections
 
 PROJECT = Path(__file__).resolve().parents[1]
 CATALOG = PROJECT / "catalog" / "catalog.tsv"
@@ -41,7 +41,10 @@ def main():
         (("Keyed" if row["kind"] == "Keyed" else row["def_type"]), row["key"]): row
         for row in rows
     }
-    source_expected = set(inventory_defs()) | {("Keyed", key) for key in inventory_keyed()}
+    source_expected = {
+        (("Keyed" if kind == "Keyed" else def_type), key)
+        for kind, def_type, key in effective_source_identities()
+    }
     catalog_expected = {
         (("Keyed" if row["kind"] == "Keyed" else row["def_type"]), row["key"])
         for row in rows
@@ -53,6 +56,21 @@ def main():
             f"catalog/source mismatch: missing {len(source_expected - catalog_expected)}, "
             f"extra {len(catalog_expected - source_expected)}"
         )
+    for correction in load_runtime_corrections():
+        identity = (
+            ("Keyed" if correction["kind"] == "Keyed" else correction["def_type"]),
+            correction["key"],
+        )
+        if correction["action"] == "remove" and identity in expected:
+            errors.append(f"removed runtime key still present: {identity}")
+        if correction["action"] == "add":
+            row = expected.get(identity)
+            if (
+                not row
+                or row["english"] != correction["english"]
+                or row["french"] != correction["french"]
+            ):
+                errors.append(f"runtime addition mismatch: {identity}")
     if duplicates:
         errors.append(f"duplicate keys: {len(duplicates)}")
     missing = sorted(set(expected) - set(actual))

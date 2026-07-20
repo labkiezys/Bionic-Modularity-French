@@ -1,113 +1,286 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
+  <BM_AuraModule_Attack_Cryo.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_AuraModule_Attack_Cryo.comps.CompRequiresHediffFuel.noFuel>
   <BM_AuraModule_Attack_Cryo.description>Activez le module cryoprojecteur de cette personne. Il refroidira tous les espaces clos et provoquera une hypothermie chez tous les êtres à portée.</BM_AuraModule_Attack_Cryo.description>
   <BM_AuraModule_Attack_Cryo.label>Activer le cryoprojecteur</BM_AuraModule_Attack_Cryo.label>
+  <BM_AuraModule_Attack_Mag.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_AuraModule_Attack_Mag.comps.CompRequiresHediffFuel.noFuel>
   <BM_AuraModule_Attack_Mag.description>Activez le module projecteur magnétique de cette personne. Il produira des perturbations électromagnétiques qui endommageront et étourdiront tout équipement électronique, mécanoïde ou utilisateur de certains implants à proximité.</BM_AuraModule_Attack_Mag.description>
   <BM_AuraModule_Attack_Mag.label>Activer le projecteur magnétique</BM_AuraModule_Attack_Mag.label>
+  <BM_AuraModule_Attack_Med.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_AuraModule_Attack_Med.comps.CompRequiresHediffFuel.noFuel>
   <BM_AuraModule_Attack_Med.description>Activez le module projecteur médical de cette personne. Il soignera toute personne à portée.</BM_AuraModule_Attack_Med.description>
   <BM_AuraModule_Attack_Med.label>Activer le projecteur médical</BM_AuraModule_Attack_Med.label>
+  <BM_AuraModule_Attack_Pyro.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_AuraModule_Attack_Pyro.comps.CompRequiresHediffFuel.noFuel>
   <BM_AuraModule_Attack_Pyro.description>Activez le module pyroprojecteur de cette personne. Il produira de grandes quantités de chaleur et infligera des dégâts de feu à tout ce qui se trouve à portée.</BM_AuraModule_Attack_Pyro.description>
   <BM_AuraModule_Attack_Pyro.label>Activer le pyroprojecteur</BM_AuraModule_Attack_Pyro.label>
+  <BM_AuraModule_Attack_Rad.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_AuraModule_Attack_Rad.comps.CompRequiresHediffFuel.noFuel>
   <BM_AuraModule_Attack_Rad.description>Activez le module radioprojecteur de cette personne. Il produira de grandes quantités de rayonnements nocifs, provoquant une accumulation toxique chez tout être à portée.</BM_AuraModule_Attack_Rad.description>
   <BM_AuraModule_Attack_Rad.label>Activer le radioprojecteur</BM_AuraModule_Attack_Rad.label>
+  <BM_Gravdrone_CryptoTurret.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_Gravdrone_CryptoTurret.comps.CompRequiresLackOfHediff.reason>
   <BM_Gravdrone_CryptoTurret.description>Activez un gravdrone équipé d'un pistolet cryptostinger qui attaquera tout ennemi à portée.</BM_Gravdrone_CryptoTurret.description>
   <BM_Gravdrone_CryptoTurret.label>activer le gravdrone</BM_Gravdrone_CryptoTurret.label>
+  <BM_Gravdrone_MiniTurret.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_Gravdrone_MiniTurret.comps.CompRequiresLackOfHediff.reason>
   <BM_Gravdrone_MiniTurret.description>Activez un gravdrone équipé d'une mini-tourelle qui attaquera tout ennemi à portée.</BM_Gravdrone_MiniTurret.description>
   <BM_Gravdrone_MiniTurret.label>activer le gravdrone</BM_Gravdrone_MiniTurret.label>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège à ogive antigrain.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.label>déployer un piège antigrain</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège à ogive antigrain.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.label>déployer un piège antigrain</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège à ogive antigrain.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.label>déployer un piège antigrain</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège à ogive antigrain.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.label>déployer un piège antigrain</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerDeadlifeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeBurstAbilityModule_Four.description>Déclenchez une explosion de poussière de non-vie.</BM_SpacerDeadlifeBurstAbilityModule_Four.description>
   <BM_SpacerDeadlifeBurstAbilityModule_Four.label>explosion de poussière de non-vie</BM_SpacerDeadlifeBurstAbilityModule_Four.label>
+  <BM_SpacerDeadlifeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeBurstAbilityModule_One.description>Déclenchez une explosion de poussière de non-vie.</BM_SpacerDeadlifeBurstAbilityModule_One.description>
   <BM_SpacerDeadlifeBurstAbilityModule_One.label>explosion de poussière de non-vie</BM_SpacerDeadlifeBurstAbilityModule_One.label>
+  <BM_SpacerDeadlifeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeBurstAbilityModule_Three.description>Déclenchez une explosion de poussière de non-vie.</BM_SpacerDeadlifeBurstAbilityModule_Three.description>
   <BM_SpacerDeadlifeBurstAbilityModule_Three.label>explosion de poussière de non-vie</BM_SpacerDeadlifeBurstAbilityModule_Three.label>
+  <BM_SpacerDeadlifeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeBurstAbilityModule_Two.description>Déclenchez une explosion de poussière de non-vie.</BM_SpacerDeadlifeBurstAbilityModule_Two.description>
   <BM_SpacerDeadlifeBurstAbilityModule_Two.label>explosion de poussière de non-vie</BM_SpacerDeadlifeBurstAbilityModule_Two.label>
+  <BM_SpacerDeadlifeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeSpewerAbilityModule_One.description>Émettez un nuage de poussière de non-vie.</BM_SpacerDeadlifeSpewerAbilityModule_One.description>
   <BM_SpacerDeadlifeSpewerAbilityModule_One.label>émission de poussière de non-vie</BM_SpacerDeadlifeSpewerAbilityModule_One.label>
+  <BM_SpacerDeadlifeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDeadlifeSpewerAbilityModule_Two.description>Émettez un nuage de poussière de non-vie.</BM_SpacerDeadlifeSpewerAbilityModule_Two.description>
   <BM_SpacerDeadlifeSpewerAbilityModule_Two.label>émission de poussière de non-vie</BM_SpacerDeadlifeSpewerAbilityModule_Two.label>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège de poussière morte.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.label>déployer un piège de poussière morte</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège de poussière morte.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.label>déployer un piège de poussière morte</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège de poussière morte.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.label>déployer un piège de poussière morte</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège de poussière morte.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.label>déployer un piège de poussière morte</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.description>Déployez une fusée perturbatrice : elle produira un flash lumineux et une perturbation psychique locale. Celle-ci étourdit les créatures psychiquement sensibles, révèle celles qui sont invisibles et réduit brièvement leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une vaste zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.description>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.label>déployer une fusée perturbatrice</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.label>
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.description>Déployez une fusée perturbatrice : elle produira un flash lumineux et une perturbation psychique locale. Celle-ci étourdit les créatures psychiquement sensibles, révèle celles qui sont invisibles et réduit brièvement leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une vaste zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.description>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.label>déployer une fusée perturbatrice</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.label>
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.description>Déployez une fusée perturbatrice : elle produira un flash lumineux et une perturbation psychique locale. Celle-ci étourdit les créatures psychiquement sensibles, révèle celles qui sont invisibles et réduit brièvement leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une vaste zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.description>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.label>déployer une fusée perturbatrice</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.label>
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.description>Déployez une fusée perturbatrice : elle produira un flash lumineux et une perturbation psychique locale. Celle-ci étourdit les créatures psychiquement sensibles, révèle celles qui sont invisibles et réduit brièvement leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une vaste zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.description>
   <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.label>déployer une fusée perturbatrice</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.label>
+  <BM_SpacerEMPBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerEMPBurstAbilityModule_Four.description>Déclenchez une décharge IEM.</BM_SpacerEMPBurstAbilityModule_Four.description>
   <BM_SpacerEMPBurstAbilityModule_Four.label>décharge IEM</BM_SpacerEMPBurstAbilityModule_Four.label>
+  <BM_SpacerEMPBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerEMPBurstAbilityModule_One.description>Déclenchez une décharge IEM.</BM_SpacerEMPBurstAbilityModule_One.description>
   <BM_SpacerEMPBurstAbilityModule_One.label>décharge IEM</BM_SpacerEMPBurstAbilityModule_One.label>
+  <BM_SpacerEMPBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerEMPBurstAbilityModule_Three.description>Déclenchez une décharge IEM.</BM_SpacerEMPBurstAbilityModule_Three.description>
   <BM_SpacerEMPBurstAbilityModule_Three.label>décharge IEM</BM_SpacerEMPBurstAbilityModule_Three.label>
+  <BM_SpacerEMPBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerEMPBurstAbilityModule_Two.description>Déclenchez une décharge IEM.</BM_SpacerEMPBurstAbilityModule_Two.description>
   <BM_SpacerEMPBurstAbilityModule_Two.label>décharge IEM</BM_SpacerEMPBurstAbilityModule_Two.label>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège IEM.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.label>déployer un piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège IEM.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.label>déployer un piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège IEM.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.label>déployer un piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège IEM.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.label>déployer un piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège explosif.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.label>déployer un piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège explosif.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.label>déployer un piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège explosif.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.label>déployer un piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège explosif.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.label>déployer un piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerFirefoamBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerFirefoamBurstAbilityModule_Four.description>Déclenchez une explosion de mousse anti-incendie.</BM_SpacerFirefoamBurstAbilityModule_Four.description>
   <BM_SpacerFirefoamBurstAbilityModule_Four.label>explosion de mousse anti-incendie</BM_SpacerFirefoamBurstAbilityModule_Four.label>
+  <BM_SpacerFirefoamBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerFirefoamBurstAbilityModule_One.description>Déclenchez une explosion de mousse anti-incendie.</BM_SpacerFirefoamBurstAbilityModule_One.description>
   <BM_SpacerFirefoamBurstAbilityModule_One.label>explosion de mousse anti-incendie</BM_SpacerFirefoamBurstAbilityModule_One.label>
+  <BM_SpacerFirefoamBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerFirefoamBurstAbilityModule_Three.description>Déclenchez une explosion de mousse anti-incendie.</BM_SpacerFirefoamBurstAbilityModule_Three.description>
   <BM_SpacerFirefoamBurstAbilityModule_Three.label>explosion de mousse anti-incendie</BM_SpacerFirefoamBurstAbilityModule_Three.label>
+  <BM_SpacerFirefoamBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerFirefoamBurstAbilityModule_Two.description>Déclenchez une explosion de mousse anti-incendie.</BM_SpacerFirefoamBurstAbilityModule_Two.description>
   <BM_SpacerFirefoamBurstAbilityModule_Two.label>explosion de mousse anti-incendie</BM_SpacerFirefoamBurstAbilityModule_Two.label>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège à mousse anti-incendie.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.label>déployer un piège à mousse anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège à mousse anti-incendie.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.label>déployer un piège à mousse anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège à mousse anti-incendie.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.label>déployer un piège à mousse anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège à mousse anti-incendie.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.label>déployer un piège à mousse anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerHighExplosiveBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHighExplosiveBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerHighExplosiveBurstAbilityModule_Four.description>Déclenchez une explosion hautement explosive.</BM_SpacerHighExplosiveBurstAbilityModule_Four.description>
   <BM_SpacerHighExplosiveBurstAbilityModule_Four.label>explosion hautement explosive</BM_SpacerHighExplosiveBurstAbilityModule_Four.label>
+  <BM_SpacerHighExplosiveBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHighExplosiveBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerHighExplosiveBurstAbilityModule_One.description>Déclenchez une explosion hautement explosive.</BM_SpacerHighExplosiveBurstAbilityModule_One.description>
   <BM_SpacerHighExplosiveBurstAbilityModule_One.label>explosion hautement explosive</BM_SpacerHighExplosiveBurstAbilityModule_One.label>
+  <BM_SpacerHighExplosiveBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHighExplosiveBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerHighExplosiveBurstAbilityModule_Three.description>Déclenchez une explosion hautement explosive.</BM_SpacerHighExplosiveBurstAbilityModule_Three.description>
   <BM_SpacerHighExplosiveBurstAbilityModule_Three.label>explosion hautement explosive</BM_SpacerHighExplosiveBurstAbilityModule_Three.label>
+  <BM_SpacerHighExplosiveBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHighExplosiveBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerHighExplosiveBurstAbilityModule_Two.description>Déclenchez une explosion hautement explosive.</BM_SpacerHighExplosiveBurstAbilityModule_Two.description>
   <BM_SpacerHighExplosiveBurstAbilityModule_Two.label>explosion hautement explosive</BM_SpacerHighExplosiveBurstAbilityModule_Two.label>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.description>Lance et déploie un drone chasseur.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.label>déployer un drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.description>Lance et déploie un drone chasseur.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.label>déployer un drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.description>Lance et déploie un drone chasseur.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.label>déployer un drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.description>Lance et déploie un drone chasseur.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.label>déployer un drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerIncendiaryBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerIncendiaryBurstAbilityModule_Four.description>Déclenchez une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Four.description>
   <BM_SpacerIncendiaryBurstAbilityModule_Four.label>explosion incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Four.label>
+  <BM_SpacerIncendiaryBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerIncendiaryBurstAbilityModule_One.description>Déclenchez une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_One.description>
   <BM_SpacerIncendiaryBurstAbilityModule_One.label>explosion incendiaire</BM_SpacerIncendiaryBurstAbilityModule_One.label>
+  <BM_SpacerIncendiaryBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerIncendiaryBurstAbilityModule_Three.description>Déclenchez une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Three.description>
   <BM_SpacerIncendiaryBurstAbilityModule_Three.label>explosion incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Three.label>
+  <BM_SpacerIncendiaryBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerIncendiaryBurstAbilityModule_Two.description>Déclenchez une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Two.description>
   <BM_SpacerIncendiaryBurstAbilityModule_Two.label>explosion incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Two.label>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège incendiaire.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.label>déployer un piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège incendiaire.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.label>déployer un piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège incendiaire.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.label>déployer un piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège incendiaire.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.label>déployer un piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerJumpPackAbilityModule_Ability.description>Bondissez vers un endroit éloigné à l’aide de l’implant de réacteur dorsal.</BM_SpacerJumpPackAbilityModule_Ability.description>
   <BM_SpacerJumpPackAbilityModule_Ability.label>saut</BM_SpacerJumpPackAbilityModule_Ability.label>
   <BM_SpacerJumpPackAbilityModule_Ability.verbProperties.label>saut</BM_SpacerJumpPackAbilityModule_Ability.verbProperties.label>
+  <BM_SpacerLeapAbilityModule_One.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_SpacerLeapAbilityModule_One.comps.CompRequiresLackOfHediff.reason>
   <BM_SpacerLeapAbilityModule_One.description>Sautez vers un endroit éloigné en utilisant des muscles mécaniques spéciaux.</BM_SpacerLeapAbilityModule_One.description>
   <BM_SpacerLeapAbilityModule_One.label>saut mécanique</BM_SpacerLeapAbilityModule_One.label>
   <BM_SpacerLeapAbilityModule_One.verbProperties.label>saut</BM_SpacerLeapAbilityModule_One.verbProperties.label>
+  <BM_SpacerLeapAbilityModule_Two.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_SpacerLeapAbilityModule_Two.comps.CompRequiresLackOfHediff.reason>
   <BM_SpacerLeapAbilityModule_Two.description>Sautez vers un endroit éloigné en utilisant des muscles mécaniques spéciaux.</BM_SpacerLeapAbilityModule_Two.description>
   <BM_SpacerLeapAbilityModule_Two.label>saut mécanique</BM_SpacerLeapAbilityModule_Two.label>
   <BM_SpacerLeapAbilityModule_Two.verbProperties.label>saut</BM_SpacerLeapAbilityModule_Two.verbProperties.label>
+  <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.description>Déployez un bouclier bas. Une fois déployé au sol, il génère un bouclier circulaire qui laisse sortir les balles, mais les empêche d’entrer. L’unité est conçue pour ne durer que peu de temps avant de s’éteindre.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.description>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.label>déployer un bouclier bas</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Four.label>
+  <BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.description>Déployez un bouclier bas. Une fois déployé au sol, il génère un bouclier circulaire qui laisse sortir les balles, mais les empêche d’entrer. L’unité est conçue pour ne durer que peu de temps avant de s’éteindre.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.description>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.label>déployer un bouclier bas</BM_SpacerLowShieldDeployerAbilityModule_Deploy_One.label>
+  <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.description>Déployez un bouclier bas. Une fois déployé au sol, il génère un bouclier circulaire qui laisse sortir les balles, mais les empêche d’entrer. L’unité est conçue pour ne durer que peu de temps avant de s’éteindre.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.description>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.label>déployer un bouclier bas</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Three.label>
+  <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.description>Déployez un bouclier bas. Une fois déployé au sol, il génère un bouclier circulaire qui laisse sortir les balles, mais les empêche d’entrer. L’unité est conçue pour ne durer que peu de temps avant de s’éteindre.</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.description>
   <BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.label>déployer un bouclier bas</BM_SpacerLowShieldDeployerAbilityModule_Deploy_Two.label>
+  <BM_SpacerNuclearJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerNuclearJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerNuclearJumpPackAbilityModule_Ability.description>Bondissez vers un endroit éloigné à l’aide de l’implant de réacteur dorsal.</BM_SpacerNuclearJumpPackAbilityModule_Ability.description>
   <BM_SpacerNuclearJumpPackAbilityModule_Ability.label>saut</BM_SpacerNuclearJumpPackAbilityModule_Ability.label>
   <BM_SpacerNuclearJumpPackAbilityModule_Ability.verbProperties.label>saut</BM_SpacerNuclearJumpPackAbilityModule_Ability.verbProperties.label>
+  <BM_SpacerSmokeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeBurstAbilityModule_Four.description>Déclenchez un souffle de fumée.</BM_SpacerSmokeBurstAbilityModule_Four.description>
   <BM_SpacerSmokeBurstAbilityModule_Four.label>décharge de fumée</BM_SpacerSmokeBurstAbilityModule_Four.label>
+  <BM_SpacerSmokeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeBurstAbilityModule_One.description>Déclenchez un souffle de fumée.</BM_SpacerSmokeBurstAbilityModule_One.description>
   <BM_SpacerSmokeBurstAbilityModule_One.label>décharge de fumée</BM_SpacerSmokeBurstAbilityModule_One.label>
+  <BM_SpacerSmokeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeBurstAbilityModule_Three.description>Déclenchez un souffle de fumée.</BM_SpacerSmokeBurstAbilityModule_Three.description>
   <BM_SpacerSmokeBurstAbilityModule_Three.label>décharge de fumée</BM_SpacerSmokeBurstAbilityModule_Three.label>
+  <BM_SpacerSmokeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeBurstAbilityModule_Two.description>Déclenchez un souffle de fumée.</BM_SpacerSmokeBurstAbilityModule_Two.description>
   <BM_SpacerSmokeBurstAbilityModule_Two.label>décharge de fumée</BM_SpacerSmokeBurstAbilityModule_Two.label>
+  <BM_SpacerSmokeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeSpewerAbilityModule_One.description>Produisez un nuage de fumée.</BM_SpacerSmokeSpewerAbilityModule_One.description>
   <BM_SpacerSmokeSpewerAbilityModule_One.label>émission de fumée</BM_SpacerSmokeSpewerAbilityModule_One.label>
+  <BM_SpacerSmokeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerSmokeSpewerAbilityModule_Two.description>Produisez un nuage de fumée.</BM_SpacerSmokeSpewerAbilityModule_Two.description>
   <BM_SpacerSmokeSpewerAbilityModule_Two.label>émission de fumée</BM_SpacerSmokeSpewerAbilityModule_Two.label>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège fumigène.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.label>déployer un piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège fumigène.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.label>déployer un piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège fumigène.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.label>déployer un piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège fumigène.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.label>déployer un piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerToxBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxBurstAbilityModule_Four.description>Déclenchez une explosion de gaz toxique.</BM_SpacerToxBurstAbilityModule_Four.description>
   <BM_SpacerToxBurstAbilityModule_Four.label>explosion toxique</BM_SpacerToxBurstAbilityModule_Four.label>
+  <BM_SpacerToxBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxBurstAbilityModule_One.description>Déclenchez une explosion de gaz toxique.</BM_SpacerToxBurstAbilityModule_One.description>
   <BM_SpacerToxBurstAbilityModule_One.label>explosion toxique</BM_SpacerToxBurstAbilityModule_One.label>
+  <BM_SpacerToxBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxBurstAbilityModule_Three.description>Déclenchez une explosion de gaz toxique.</BM_SpacerToxBurstAbilityModule_Three.description>
   <BM_SpacerToxBurstAbilityModule_Three.label>explosion toxique</BM_SpacerToxBurstAbilityModule_Three.label>
+  <BM_SpacerToxBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxBurstAbilityModule_Two.description>Déclenchez une explosion de gaz toxique.</BM_SpacerToxBurstAbilityModule_Two.description>
   <BM_SpacerToxBurstAbilityModule_Two.label>explosion toxique</BM_SpacerToxBurstAbilityModule_Two.label>
+  <BM_SpacerToxSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxSpewerAbilityModule_One.description>Produisez un nuage de gaz toxique.</BM_SpacerToxSpewerAbilityModule_One.description>
   <BM_SpacerToxSpewerAbilityModule_One.label>émission de gaz toxique</BM_SpacerToxSpewerAbilityModule_One.label>
+  <BM_SpacerToxSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
   <BM_SpacerToxSpewerAbilityModule_Two.description>Produisez un nuage de gaz toxique.</BM_SpacerToxSpewerAbilityModule_Two.description>
   <BM_SpacerToxSpewerAbilityModule_Two.label>émission de gaz toxique</BM_SpacerToxSpewerAbilityModule_Two.label>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège toxique.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.label>déployer un piège toxique</BM_SpacerToxTrapDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège toxique.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerToxTrapDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_One.label>déployer un piège toxique</BM_SpacerToxTrapDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège toxique.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.label>déployer un piège toxique</BM_SpacerToxTrapDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège toxique.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.label>déployer un piège toxique</BM_SpacerToxTrapDeployerAbilityModule_Throw_Two.label>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerTurretDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Four.description>Lance et déploie une tourelle.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerTurretDeployerAbilityModule_Throw_Four.description>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Four.label>déployer une tourelle</BM_SpacerTurretDeployerAbilityModule_Throw_Four.label>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerTurretDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_One.description>Lance et déploie une tourelle.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerTurretDeployerAbilityModule_Throw_One.description>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_One.label>déployer une tourelle</BM_SpacerTurretDeployerAbilityModule_Throw_One.label>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerTurretDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Three.description>Lance et déploie une tourelle.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerTurretDeployerAbilityModule_Throw_Three.description>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Three.label>déployer une tourelle</BM_SpacerTurretDeployerAbilityModule_Throw_Three.label>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Aucun carburant disponible.</BM_SpacerTurretDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Two.description>Lance et déploie une tourelle.\n\n&lt;i&gt;&lt;color=#66E0E4FF&gt;Bionic modularity&lt;/color&gt;&lt;/i&gt;</BM_SpacerTurretDeployerAbilityModule_Throw_Two.description>
+  <BM_SpacerTurretDeployerAbilityModule_Throw_Two.label>déployer une tourelle</BM_SpacerTurretDeployerAbilityModule_Throw_Two.label>
 </LanguageData>
